@@ -1,0 +1,781 @@
+Year,Quarter,Period,BICS_Wave,Time_Index,Industry_Sector,Business_Size_Band,Size_Rank,Using_AI_Pct,Planning_AI_Pct,Not_Using_AI_Pct,Avg_AI_Technologies,Above_National_Benchmark
+2023,Q3,2023-Q3,Wave 92,1,Information and communication,0 to 9 employees,1,15.91,11.5,72.59,1.42,0
+2023,Q3,2023-Q3,Wave 92,1,Information and communication,10 to 49 employees,2,17.61,11.87,70.52,1.43,0
+2023,Q3,2023-Q3,Wave 92,1,Information and communication,50 to 99 employees,3,21.02,12.62,66.36,1.46,0
+2023,Q3,2023-Q3,Wave 92,1,Information and communication,100 to 249 employees,4,24.43,13.37,62.2,1.48,0
+2023,Q3,2023-Q3,Wave 92,1,Information and communication,250+ employees,5,27.84,14.12,58.04,1.5,0
+2023,Q3,2023-Q3,Wave 92,1,Education (private sector),0 to 9 employees,1,13.99,11.08,74.93,1.41,0
+2023,Q3,2023-Q3,Wave 92,1,Education (private sector),10 to 49 employees,2,15.49,11.41,73.1,1.42,0
+2023,Q3,2023-Q3,Wave 92,1,Education (private sector),50 to 99 employees,3,18.48,12.07,69.45,1.44,0
+2023,Q3,2023-Q3,Wave 92,1,Education (private sector),100 to 249 employees,4,21.48,12.73,65.79,1.46,0
+2023,Q3,2023-Q3,Wave 92,1,Education (private sector),250+ employees,5,24.48,13.39,62.13,1.48,0
+2023,Q3,2023-Q3,Wave 92,1,"Professional, scientific and technical activities",0 to 9 employees,1,13.17,10.9,75.93,1.41,0
+2023,Q3,2023-Q3,Wave 92,1,"Professional, scientific and technical activities",10 to 49 employees,2,14.58,11.21,74.21,1.41,0
+2023,Q3,2023-Q3,Wave 92,1,"Professional, scientific and technical activities",50 to 99 employees,3,17.4,11.83,70.77,1.43,0
+2023,Q3,2023-Q3,Wave 92,1,"Professional, scientific and technical activities",100 to 249 employees,4,20.22,12.45,67.33,1.45,0
+2023,Q3,2023-Q3,Wave 92,1,"Professional, scientific and technical activities",250+ employees,5,23.04,13.07,63.89,1.47,0
+2023,Q3,2023-Q3,Wave 92,1,"Arts, entertainment and recreation",0 to 9 employees,1,11.25,10.47,78.28,1.39,0
+2023,Q3,2023-Q3,Wave 92,1,"Arts, entertainment and recreation",10 to 49 employees,2,12.45,10.74,76.81,1.4,0
+2023,Q3,2023-Q3,Wave 92,1,"Arts, entertainment and recreation",50 to 99 employees,3,14.86,11.27,73.87,1.42,0
+2023,Q3,2023-Q3,Wave 92,1,"Arts, entertainment and recreation",100 to 249 employees,4,17.27,11.8,70.93,1.43,0
+2023,Q3,2023-Q3,Wave 92,1,"Arts, entertainment and recreation",250+ employees,5,19.68,12.33,67.99,1.45,0
+2023,Q3,2023-Q3,Wave 92,1,Administrative and support service activities,0 to 9 employees,1,10.42,10.29,79.29,1.39,0
+2023,Q3,2023-Q3,Wave 92,1,Administrative and support service activities,10 to 49 employees,2,11.54,10.54,77.92,1.4,0
+2023,Q3,2023-Q3,Wave 92,1,Administrative and support service activities,50 to 99 employees,3,13.77,11.03,75.2,1.41,0
+2023,Q3,2023-Q3,Wave 92,1,Administrative and support service activities,100 to 249 employees,4,16.01,11.52,72.47,1.42,0
+2023,Q3,2023-Q3,Wave 92,1,Administrative and support service activities,250+ employees,5,18.24,12.01,69.75,1.44,0
+2023,Q3,2023-Q3,Wave 92,1,Real estate activities,0 to 9 employees,1,9.6,10.11,80.29,1.38,0
+2023,Q3,2023-Q3,Wave 92,1,Real estate activities,10 to 49 employees,2,10.63,10.34,79.03,1.39,0
+2023,Q3,2023-Q3,Wave 92,1,Real estate activities,50 to 99 employees,3,12.69,10.79,76.52,1.4,0
+2023,Q3,2023-Q3,Wave 92,1,Real estate activities,100 to 249 employees,4,14.74,11.24,74.02,1.42,0
+2023,Q3,2023-Q3,Wave 92,1,Real estate activities,250+ employees,5,16.8,11.7,71.5,1.43,0
+2023,Q3,2023-Q3,Wave 92,1,Other service activities,0 to 9 employees,1,9.05,9.99,80.96,1.38,0
+2023,Q3,2023-Q3,Wave 92,1,Other service activities,10 to 49 employees,2,10.02,10.2,79.78,1.39,0
+2023,Q3,2023-Q3,Wave 92,1,Other service activities,50 to 99 employees,3,11.96,10.63,77.41,1.4,0
+2023,Q3,2023-Q3,Wave 92,1,Other service activities,100 to 249 employees,4,13.9,11.06,75.04,1.41,0
+2023,Q3,2023-Q3,Wave 92,1,Other service activities,250+ employees,5,15.84,11.48,72.68,1.42,0
+2023,Q3,2023-Q3,Wave 92,1,Manufacturing,0 to 9 employees,1,8.5,9.87,81.63,1.38,0
+2023,Q3,2023-Q3,Wave 92,1,Manufacturing,10 to 49 employees,2,9.41,10.07,80.52,1.38,0
+2023,Q3,2023-Q3,Wave 92,1,Manufacturing,50 to 99 employees,3,11.24,10.47,78.29,1.39,0
+2023,Q3,2023-Q3,Wave 92,1,Manufacturing,100 to 249 employees,4,13.06,10.87,76.07,1.4,0
+2023,Q3,2023-Q3,Wave 92,1,Manufacturing,250+ employees,5,14.88,11.27,73.85,1.42,0
+2023,Q3,2023-Q3,Wave 92,1,Human health and social work (private),0 to 9 employees,1,7.95,9.75,82.3,1.37,0
+2023,Q3,2023-Q3,Wave 92,1,Human health and social work (private),10 to 49 employees,2,8.81,9.94,81.25,1.38,0
+2023,Q3,2023-Q3,Wave 92,1,Human health and social work (private),50 to 99 employees,3,10.51,10.31,79.18,1.39,0
+2023,Q3,2023-Q3,Wave 92,1,Human health and social work (private),100 to 249 employees,4,12.22,10.69,77.09,1.4,0
+2023,Q3,2023-Q3,Wave 92,1,Human health and social work (private),250+ employees,5,13.92,11.06,75.02,1.41,0
+2023,Q3,2023-Q3,Wave 92,1,Accommodation and food service activities,0 to 9 employees,1,6.58,9.45,83.97,1.36,0
+2023,Q3,2023-Q3,Wave 92,1,Accommodation and food service activities,10 to 49 employees,2,7.29,9.6,83.11,1.37,0
+2023,Q3,2023-Q3,Wave 92,1,Accommodation and food service activities,50 to 99 employees,3,8.7,9.91,81.39,1.38,0
+2023,Q3,2023-Q3,Wave 92,1,Accommodation and food service activities,100 to 249 employees,4,10.11,10.22,79.67,1.39,0
+2023,Q3,2023-Q3,Wave 92,1,Accommodation and food service activities,250+ employees,5,11.52,10.53,77.95,1.39,0
+2023,Q3,2023-Q3,Wave 92,1,Wholesale and retail trade,0 to 9 employees,1,6.31,9.39,84.3,1.36,0
+2023,Q3,2023-Q3,Wave 92,1,Wholesale and retail trade,10 to 49 employees,2,6.98,9.54,83.48,1.37,0
+2023,Q3,2023-Q3,Wave 92,1,Wholesale and retail trade,50 to 99 employees,3,8.34,9.83,81.83,1.37,0
+2023,Q3,2023-Q3,Wave 92,1,Wholesale and retail trade,100 to 249 employees,4,9.69,10.13,80.18,1.38,0
+2023,Q3,2023-Q3,Wave 92,1,Wholesale and retail trade,250+ employees,5,11.04,10.43,78.53,1.39,0
+2023,Q3,2023-Q3,Wave 92,1,Transportation and storage,0 to 9 employees,1,5.21,9.15,85.64,1.35,0
+2023,Q3,2023-Q3,Wave 92,1,Transportation and storage,10 to 49 employees,2,5.77,9.27,84.96,1.36,0
+2023,Q3,2023-Q3,Wave 92,1,Transportation and storage,50 to 99 employees,3,6.89,9.52,83.59,1.36,0
+2023,Q3,2023-Q3,Wave 92,1,Transportation and storage,100 to 249 employees,4,8,9.76,82.24,1.37,0
+2023,Q3,2023-Q3,Wave 92,1,Transportation and storage,250+ employees,5,9.12,10.01,80.87,1.38,0
+2023,Q3,2023-Q3,Wave 92,1,Construction,0 to 9 employees,1,3.57,8.79,87.64,1.34,0
+2023,Q3,2023-Q3,Wave 92,1,Construction,10 to 49 employees,2,3.95,8.87,87.18,1.35,0
+2023,Q3,2023-Q3,Wave 92,1,Construction,50 to 99 employees,3,4.71,9.04,86.25,1.35,0
+2023,Q3,2023-Q3,Wave 92,1,Construction,100 to 249 employees,4,5.48,9.21,85.31,1.36,0
+2023,Q3,2023-Q3,Wave 92,1,Construction,250+ employees,5,6.24,9.37,84.39,1.36,0
+2023,Q4,2023-Q4,Wave 98,2,Information and communication,0 to 9 employees,1,18.56,12.08,69.36,1.44,0
+2023,Q4,2023-Q4,Wave 98,2,Information and communication,10 to 49 employees,2,20.55,12.52,66.93,1.45,0
+2023,Q4,2023-Q4,Wave 98,2,Information and communication,50 to 99 employees,3,24.53,13.4,62.07,1.48,0
+2023,Q4,2023-Q4,Wave 98,2,Information and communication,100 to 249 employees,4,28.5,14.27,57.23,1.51,0
+2023,Q4,2023-Q4,Wave 98,2,Information and communication,250+ employees,5,32.48,15.15,52.37,1.53,0
+2023,Q4,2023-Q4,Wave 98,2,Education (private sector),0 to 9 employees,1,16.32,11.59,72.09,1.43,0
+2023,Q4,2023-Q4,Wave 98,2,Education (private sector),10 to 49 employees,2,18.07,11.98,69.95,1.44,0
+2023,Q4,2023-Q4,Wave 98,2,Education (private sector),50 to 99 employees,3,21.57,12.75,65.68,1.46,0
+2023,Q4,2023-Q4,Wave 98,2,Education (private sector),100 to 249 employees,4,25.06,13.51,61.43,1.48,0
+2023,Q4,2023-Q4,Wave 98,2,Education (private sector),250+ employees,5,28.56,14.28,57.16,1.51,0
+2023,Q4,2023-Q4,Wave 98,2,"Professional, scientific and technical activities",0 to 9 employees,1,15.36,11.38,73.26,1.42,0
+2023,Q4,2023-Q4,Wave 98,2,"Professional, scientific and technical activities",10 to 49 employees,2,17.01,11.74,71.25,1.43,0
+2023,Q4,2023-Q4,Wave 98,2,"Professional, scientific and technical activities",50 to 99 employees,3,20.3,12.47,67.23,1.45,0
+2023,Q4,2023-Q4,Wave 98,2,"Professional, scientific and technical activities",100 to 249 employees,4,23.59,13.19,63.22,1.47,0
+2023,Q4,2023-Q4,Wave 98,2,"Professional, scientific and technical activities",250+ employees,5,26.88,13.91,59.21,1.49,0
+2023,Q4,2023-Q4,Wave 98,2,"Arts, entertainment and recreation",0 to 9 employees,1,13.12,10.89,75.99,1.41,0
+2023,Q4,2023-Q4,Wave 98,2,"Arts, entertainment and recreation",10 to 49 employees,2,14.53,11.2,74.27,1.41,0
+2023,Q4,2023-Q4,Wave 98,2,"Arts, entertainment and recreation",50 to 99 employees,3,17.34,11.81,70.85,1.43,0
+2023,Q4,2023-Q4,Wave 98,2,"Arts, entertainment and recreation",100 to 249 employees,4,20.15,12.43,67.42,1.45,0
+2023,Q4,2023-Q4,Wave 98,2,"Arts, entertainment and recreation",250+ employees,5,22.96,13.05,63.99,1.47,0
+2023,Q4,2023-Q4,Wave 98,2,Administrative and support service activities,0 to 9 employees,1,12.16,10.68,77.16,1.4,0
+2023,Q4,2023-Q4,Wave 98,2,Administrative and support service activities,10 to 49 employees,2,13.46,10.96,75.58,1.41,0
+2023,Q4,2023-Q4,Wave 98,2,Administrative and support service activities,50 to 99 employees,3,16.07,11.54,72.39,1.42,0
+2023,Q4,2023-Q4,Wave 98,2,Administrative and support service activities,100 to 249 employees,4,18.67,12.11,69.22,1.44,0
+2023,Q4,2023-Q4,Wave 98,2,Administrative and support service activities,250+ employees,5,21.28,12.68,66.04,1.46,0
+2023,Q4,2023-Q4,Wave 98,2,Real estate activities,0 to 9 employees,1,11.2,10.46,78.34,1.39,0
+2023,Q4,2023-Q4,Wave 98,2,Real estate activities,10 to 49 employees,2,12.4,10.73,76.87,1.4,0
+2023,Q4,2023-Q4,Wave 98,2,Real estate activities,50 to 99 employees,3,14.8,11.26,73.94,1.42,0
+2023,Q4,2023-Q4,Wave 98,2,Real estate activities,100 to 249 employees,4,17.2,11.78,71.02,1.43,0
+2023,Q4,2023-Q4,Wave 98,2,Real estate activities,250+ employees,5,19.6,12.31,68.09,1.45,0
+2023,Q4,2023-Q4,Wave 98,2,Other service activities,0 to 9 employees,1,10.56,10.32,79.12,1.39,0
+2023,Q4,2023-Q4,Wave 98,2,Other service activities,10 to 49 employees,2,11.69,10.57,77.74,1.4,0
+2023,Q4,2023-Q4,Wave 98,2,Other service activities,50 to 99 employees,3,13.95,11.07,74.98,1.41,0
+2023,Q4,2023-Q4,Wave 98,2,Other service activities,100 to 249 employees,4,16.22,11.57,72.21,1.43,0
+2023,Q4,2023-Q4,Wave 98,2,Other service activities,250+ employees,5,18.48,12.07,69.45,1.44,0
+2023,Q4,2023-Q4,Wave 98,2,Manufacturing,0 to 9 employees,1,9.92,10.18,79.9,1.38,0
+2023,Q4,2023-Q4,Wave 98,2,Manufacturing,10 to 49 employees,2,10.98,10.42,78.6,1.39,0
+2023,Q4,2023-Q4,Wave 98,2,Manufacturing,50 to 99 employees,3,13.11,10.88,76.01,1.41,0
+2023,Q4,2023-Q4,Wave 98,2,Manufacturing,100 to 249 employees,4,15.23,11.35,73.42,1.42,0
+2023,Q4,2023-Q4,Wave 98,2,Manufacturing,250+ employees,5,17.36,11.82,70.82,1.43,0
+2023,Q4,2023-Q4,Wave 98,2,Human health and social work (private),0 to 9 employees,1,9.28,10.04,80.68,1.38,0
+2023,Q4,2023-Q4,Wave 98,2,Human health and social work (private),10 to 49 employees,2,10.27,10.26,79.47,1.39,0
+2023,Q4,2023-Q4,Wave 98,2,Human health and social work (private),50 to 99 employees,3,12.26,10.7,77.04,1.4,0
+2023,Q4,2023-Q4,Wave 98,2,Human health and social work (private),100 to 249 employees,4,14.25,11.13,74.62,1.41,0
+2023,Q4,2023-Q4,Wave 98,2,Human health and social work (private),250+ employees,5,16.24,11.57,72.19,1.43,0
+2023,Q4,2023-Q4,Wave 98,2,Accommodation and food service activities,0 to 9 employees,1,7.68,9.69,82.63,1.37,0
+2023,Q4,2023-Q4,Wave 98,2,Accommodation and food service activities,10 to 49 employees,2,8.5,9.87,81.63,1.38,0
+2023,Q4,2023-Q4,Wave 98,2,Accommodation and food service activities,50 to 99 employees,3,10.15,10.23,79.62,1.39,0
+2023,Q4,2023-Q4,Wave 98,2,Accommodation and food service activities,100 to 249 employees,4,11.79,10.59,77.62,1.4,0
+2023,Q4,2023-Q4,Wave 98,2,Accommodation and food service activities,250+ employees,5,13.44,10.96,75.6,1.41,0
+2023,Q4,2023-Q4,Wave 98,2,Wholesale and retail trade,0 to 9 employees,1,7.36,9.62,83.02,1.37,0
+2023,Q4,2023-Q4,Wave 98,2,Wholesale and retail trade,10 to 49 employees,2,8.15,9.79,82.06,1.37,0
+2023,Q4,2023-Q4,Wave 98,2,Wholesale and retail trade,50 to 99 employees,3,9.73,10.14,80.13,1.38,0
+2023,Q4,2023-Q4,Wave 98,2,Wholesale and retail trade,100 to 249 employees,4,11.3,10.49,78.21,1.39,0
+2023,Q4,2023-Q4,Wave 98,2,Wholesale and retail trade,250+ employees,5,12.88,10.83,76.29,1.4,0
+2023,Q4,2023-Q4,Wave 98,2,Transportation and storage,0 to 9 employees,1,6.08,9.34,84.58,1.36,0
+2023,Q4,2023-Q4,Wave 98,2,Transportation and storage,10 to 49 employees,2,6.73,9.48,83.79,1.36,0
+2023,Q4,2023-Q4,Wave 98,2,Transportation and storage,50 to 99 employees,3,8.03,9.77,82.2,1.37,0
+2023,Q4,2023-Q4,Wave 98,2,Transportation and storage,100 to 249 employees,4,9.34,10.05,80.61,1.38,0
+2023,Q4,2023-Q4,Wave 98,2,Transportation and storage,250+ employees,5,10.64,10.34,79.02,1.39,0
+2023,Q4,2023-Q4,Wave 98,2,Construction,0 to 9 employees,1,4.16,8.92,86.92,1.35,0
+2023,Q4,2023-Q4,Wave 98,2,Construction,10 to 49 employees,2,4.61,9.01,86.38,1.35,0
+2023,Q4,2023-Q4,Wave 98,2,Construction,50 to 99 employees,3,5.5,9.21,85.29,1.36,0
+2023,Q4,2023-Q4,Wave 98,2,Construction,100 to 249 employees,4,6.39,9.41,84.2,1.36,0
+2023,Q4,2023-Q4,Wave 98,2,Construction,250+ employees,5,7.28,9.6,83.12,1.37,0
+2024,Q1,2024-Q1,Wave 105,3,Information and communication,0 to 9 employees,1,21.87,12.81,65.32,1.46,0
+2024,Q1,2024-Q1,Wave 105,3,Information and communication,10 to 49 employees,2,24.22,13.33,62.45,1.48,0
+2024,Q1,2024-Q1,Wave 105,3,Information and communication,50 to 99 employees,3,28.91,14.36,56.73,1.51,0
+2024,Q1,2024-Q1,Wave 105,3,Information and communication,100 to 249 employees,4,33.59,15.39,51.02,1.54,0
+2024,Q1,2024-Q1,Wave 105,3,Information and communication,250+ employees,5,38.28,16.42,45.3,1.57,1
+2024,Q1,2024-Q1,Wave 105,3,Education (private sector),0 to 9 employees,1,19.23,12.23,68.54,1.44,0
+2024,Q1,2024-Q1,Wave 105,3,Education (private sector),10 to 49 employees,2,21.3,12.69,66.01,1.46,0
+2024,Q1,2024-Q1,Wave 105,3,Education (private sector),50 to 99 employees,3,25.42,13.59,60.99,1.49,0
+2024,Q1,2024-Q1,Wave 105,3,Education (private sector),100 to 249 employees,4,29.54,14.5,55.96,1.51,0
+2024,Q1,2024-Q1,Wave 105,3,Education (private sector),250+ employees,5,33.66,15.41,50.93,1.54,0
+2024,Q1,2024-Q1,Wave 105,3,"Professional, scientific and technical activities",0 to 9 employees,1,18.1,11.98,69.92,1.44,0
+2024,Q1,2024-Q1,Wave 105,3,"Professional, scientific and technical activities",10 to 49 employees,2,20.04,12.41,67.55,1.45,0
+2024,Q1,2024-Q1,Wave 105,3,"Professional, scientific and technical activities",50 to 99 employees,3,23.92,13.26,62.82,1.48,0
+2024,Q1,2024-Q1,Wave 105,3,"Professional, scientific and technical activities",100 to 249 employees,4,27.8,14.12,58.08,1.5,0
+2024,Q1,2024-Q1,Wave 105,3,"Professional, scientific and technical activities",250+ employees,5,31.68,14.97,53.35,1.53,0
+2024,Q1,2024-Q1,Wave 105,3,"Arts, entertainment and recreation",0 to 9 employees,1,15.46,11.4,73.14,1.42,0
+2024,Q1,2024-Q1,Wave 105,3,"Arts, entertainment and recreation",10 to 49 employees,2,17.12,11.77,71.11,1.43,0
+2024,Q1,2024-Q1,Wave 105,3,"Arts, entertainment and recreation",50 to 99 employees,3,20.43,12.49,67.08,1.45,0
+2024,Q1,2024-Q1,Wave 105,3,"Arts, entertainment and recreation",100 to 249 employees,4,23.75,13.22,63.03,1.47,0
+2024,Q1,2024-Q1,Wave 105,3,"Arts, entertainment and recreation",250+ employees,5,27.06,13.95,58.99,1.5,0
+2024,Q1,2024-Q1,Wave 105,3,Administrative and support service activities,0 to 9 employees,1,14.33,11.15,74.52,1.41,0
+2024,Q1,2024-Q1,Wave 105,3,Administrative and support service activities,10 to 49 employees,2,15.87,11.49,72.64,1.42,0
+2024,Q1,2024-Q1,Wave 105,3,Administrative and support service activities,50 to 99 employees,3,18.94,12.17,68.89,1.44,0
+2024,Q1,2024-Q1,Wave 105,3,Administrative and support service activities,100 to 249 employees,4,22.01,12.84,65.15,1.46,0
+2024,Q1,2024-Q1,Wave 105,3,Administrative and support service activities,250+ employees,5,25.08,13.52,61.4,1.48,0
+2024,Q1,2024-Q1,Wave 105,3,Real estate activities,0 to 9 employees,1,13.2,10.9,75.9,1.41,0
+2024,Q1,2024-Q1,Wave 105,3,Real estate activities,10 to 49 employees,2,14.61,11.21,74.18,1.41,0
+2024,Q1,2024-Q1,Wave 105,3,Real estate activities,50 to 99 employees,3,17.44,11.84,70.72,1.43,0
+2024,Q1,2024-Q1,Wave 105,3,Real estate activities,100 to 249 employees,4,20.27,12.46,67.27,1.45,0
+2024,Q1,2024-Q1,Wave 105,3,Real estate activities,250+ employees,5,23.1,13.08,63.82,1.47,0
+2024,Q1,2024-Q1,Wave 105,3,Other service activities,0 to 9 employees,1,12.45,10.74,76.81,1.4,0
+2024,Q1,2024-Q1,Wave 105,3,Other service activities,10 to 49 employees,2,13.78,11.03,75.19,1.41,0
+2024,Q1,2024-Q1,Wave 105,3,Other service activities,50 to 99 employees,3,16.45,11.62,71.93,1.43,0
+2024,Q1,2024-Q1,Wave 105,3,Other service activities,100 to 249 employees,4,19.11,12.2,68.69,1.44,0
+2024,Q1,2024-Q1,Wave 105,3,Other service activities,250+ employees,5,21.78,12.79,65.43,1.46,0
+2024,Q1,2024-Q1,Wave 105,3,Manufacturing,0 to 9 employees,1,11.69,10.57,77.74,1.4,0
+2024,Q1,2024-Q1,Wave 105,3,Manufacturing,10 to 49 employees,2,12.94,10.85,76.21,1.4,0
+2024,Q1,2024-Q1,Wave 105,3,Manufacturing,50 to 99 employees,3,15.45,11.4,73.15,1.42,0
+2024,Q1,2024-Q1,Wave 105,3,Manufacturing,100 to 249 employees,4,17.95,11.95,70.1,1.44,0
+2024,Q1,2024-Q1,Wave 105,3,Manufacturing,250+ employees,5,20.46,12.5,67.04,1.45,0
+2024,Q1,2024-Q1,Wave 105,3,Human health and social work (private),0 to 9 employees,1,10.94,10.41,78.65,1.39,0
+2024,Q1,2024-Q1,Wave 105,3,Human health and social work (private),10 to 49 employees,2,12.11,10.66,77.23,1.4,0
+2024,Q1,2024-Q1,Wave 105,3,Human health and social work (private),50 to 99 employees,3,14.45,11.18,74.37,1.41,0
+2024,Q1,2024-Q1,Wave 105,3,Human health and social work (private),100 to 249 employees,4,16.8,11.7,71.5,1.43,0
+2024,Q1,2024-Q1,Wave 105,3,Human health and social work (private),250+ employees,5,19.14,12.21,68.65,1.44,0
+2024,Q1,2024-Q1,Wave 105,3,Accommodation and food service activities,0 to 9 employees,1,9.05,9.99,80.96,1.38,0
+2024,Q1,2024-Q1,Wave 105,3,Accommodation and food service activities,10 to 49 employees,2,10.02,10.2,79.78,1.39,0
+2024,Q1,2024-Q1,Wave 105,3,Accommodation and food service activities,50 to 99 employees,3,11.96,10.63,77.41,1.4,0
+2024,Q1,2024-Q1,Wave 105,3,Accommodation and food service activities,100 to 249 employees,4,13.9,11.06,75.04,1.41,0
+2024,Q1,2024-Q1,Wave 105,3,Accommodation and food service activities,250+ employees,5,15.84,11.48,72.68,1.42,0
+2024,Q1,2024-Q1,Wave 105,3,Wholesale and retail trade,0 to 9 employees,1,8.67,9.91,81.42,1.38,0
+2024,Q1,2024-Q1,Wave 105,3,Wholesale and retail trade,10 to 49 employees,2,9.6,10.11,80.29,1.38,0
+2024,Q1,2024-Q1,Wave 105,3,Wholesale and retail trade,50 to 99 employees,3,11.46,10.52,78.02,1.39,0
+2024,Q1,2024-Q1,Wave 105,3,Wholesale and retail trade,100 to 249 employees,4,13.32,10.93,75.75,1.41,0
+2024,Q1,2024-Q1,Wave 105,3,Wholesale and retail trade,250+ employees,5,15.18,11.34,73.48,1.42,0
+2024,Q1,2024-Q1,Wave 105,3,Transportation and storage,0 to 9 employees,1,7.17,9.58,83.25,1.37,0
+2024,Q1,2024-Q1,Wave 105,3,Transportation and storage,10 to 49 employees,2,7.93,9.74,82.33,1.37,0
+2024,Q1,2024-Q1,Wave 105,3,Transportation and storage,50 to 99 employees,3,9.47,10.08,80.45,1.38,0
+2024,Q1,2024-Q1,Wave 105,3,Transportation and storage,100 to 249 employees,4,11,10.42,78.58,1.39,0
+2024,Q1,2024-Q1,Wave 105,3,Transportation and storage,250+ employees,5,12.54,10.76,76.7,1.4,0
+2024,Q1,2024-Q1,Wave 105,3,Construction,0 to 9 employees,1,4.9,9.08,86.02,1.35,0
+2024,Q1,2024-Q1,Wave 105,3,Construction,10 to 49 employees,2,5.43,9.19,85.38,1.36,0
+2024,Q1,2024-Q1,Wave 105,3,Construction,50 to 99 employees,3,6.48,9.43,84.09,1.36,0
+2024,Q1,2024-Q1,Wave 105,3,Construction,100 to 249 employees,4,7.53,9.66,82.81,1.37,0
+2024,Q1,2024-Q1,Wave 105,3,Construction,250+ employees,5,8.58,9.89,81.53,1.38,0
+2024,Q2,2024-Q2,Wave 111,4,Information and communication,0 to 9 employees,1,25.19,13.54,61.27,1.48,0
+2024,Q2,2024-Q2,Wave 111,4,Information and communication,10 to 49 employees,2,27.89,14.14,57.97,1.5,0
+2024,Q2,2024-Q2,Wave 111,4,Information and communication,50 to 99 employees,3,33.28,15.32,51.4,1.54,0
+2024,Q2,2024-Q2,Wave 111,4,Information and communication,100 to 249 employees,4,38.68,16.51,44.81,1.57,1
+2024,Q2,2024-Q2,Wave 111,4,Information and communication,250+ employees,5,44.08,17.7,38.22,1.61,1
+2024,Q2,2024-Q2,Wave 111,4,Education (private sector),0 to 9 employees,1,22.15,12.87,64.98,1.46,0
+2024,Q2,2024-Q2,Wave 111,4,Education (private sector),10 to 49 employees,2,24.52,13.39,62.09,1.48,0
+2024,Q2,2024-Q2,Wave 111,4,Education (private sector),50 to 99 employees,3,29.27,14.44,56.29,1.51,0
+2024,Q2,2024-Q2,Wave 111,4,Education (private sector),100 to 249 employees,4,34.01,15.48,50.51,1.54,0
+2024,Q2,2024-Q2,Wave 111,4,Education (private sector),250+ employees,5,38.76,16.53,44.71,1.57,1
+2024,Q2,2024-Q2,Wave 111,4,"Professional, scientific and technical activities",0 to 9 employees,1,20.85,12.59,66.56,1.46,0
+2024,Q2,2024-Q2,Wave 111,4,"Professional, scientific and technical activities",10 to 49 employees,2,23.08,13.08,63.84,1.47,0
+2024,Q2,2024-Q2,Wave 111,4,"Professional, scientific and technical activities",50 to 99 employees,3,27.55,14.06,58.39,1.5,0
+2024,Q2,2024-Q2,Wave 111,4,"Professional, scientific and technical activities",100 to 249 employees,4,32.01,15.04,52.95,1.53,0
+2024,Q2,2024-Q2,Wave 111,4,"Professional, scientific and technical activities",250+ employees,5,36.48,16.03,47.49,1.56,1
+2024,Q2,2024-Q2,Wave 111,4,"Arts, entertainment and recreation",0 to 9 employees,1,17.81,11.92,70.27,1.44,0
+2024,Q2,2024-Q2,Wave 111,4,"Arts, entertainment and recreation",10 to 49 employees,2,19.71,12.34,67.95,1.45,0
+2024,Q2,2024-Q2,Wave 111,4,"Arts, entertainment and recreation",50 to 99 employees,3,23.53,13.18,63.29,1.47,0
+2024,Q2,2024-Q2,Wave 111,4,"Arts, entertainment and recreation",100 to 249 employees,4,27.34,14.01,58.65,1.5,0
+2024,Q2,2024-Q2,Wave 111,4,"Arts, entertainment and recreation",250+ employees,5,31.16,14.86,53.98,1.52,0
+2024,Q2,2024-Q2,Wave 111,4,Administrative and support service activities,0 to 9 employees,1,16.5,11.63,71.87,1.43,0
+2024,Q2,2024-Q2,Wave 111,4,Administrative and support service activities,10 to 49 employees,2,18.27,12.02,69.71,1.44,0
+2024,Q2,2024-Q2,Wave 111,4,Administrative and support service activities,50 to 99 employees,3,21.81,12.8,65.39,1.46,0
+2024,Q2,2024-Q2,Wave 111,4,Administrative and support service activities,100 to 249 employees,4,25.34,13.57,61.09,1.48,0
+2024,Q2,2024-Q2,Wave 111,4,Administrative and support service activities,250+ employees,5,28.88,14.35,56.77,1.51,0
+2024,Q2,2024-Q2,Wave 111,4,Real estate activities,0 to 9 employees,1,15.2,11.34,73.46,1.42,0
+2024,Q2,2024-Q2,Wave 111,4,Real estate activities,10 to 49 employees,2,16.83,11.7,71.47,1.43,0
+2024,Q2,2024-Q2,Wave 111,4,Real estate activities,50 to 99 employees,3,20.09,12.42,67.49,1.45,0
+2024,Q2,2024-Q2,Wave 111,4,Real estate activities,100 to 249 employees,4,23.34,13.13,63.53,1.47,0
+2024,Q2,2024-Q2,Wave 111,4,Real estate activities,250+ employees,5,26.6,13.85,59.55,1.49,0
+2024,Q2,2024-Q2,Wave 111,4,Other service activities,0 to 9 employees,1,14.33,11.15,74.52,1.41,0
+2024,Q2,2024-Q2,Wave 111,4,Other service activities,10 to 49 employees,2,15.87,11.49,72.64,1.42,0
+2024,Q2,2024-Q2,Wave 111,4,Other service activities,50 to 99 employees,3,18.94,12.17,68.89,1.44,0
+2024,Q2,2024-Q2,Wave 111,4,Other service activities,100 to 249 employees,4,22.01,12.84,65.15,1.46,0
+2024,Q2,2024-Q2,Wave 111,4,Other service activities,250+ employees,5,25.08,13.52,61.4,1.48,0
+2024,Q2,2024-Q2,Wave 111,4,Manufacturing,0 to 9 employees,1,13.46,10.96,75.58,1.41,0
+2024,Q2,2024-Q2,Wave 111,4,Manufacturing,10 to 49 employees,2,14.91,11.28,73.81,1.42,0
+2024,Q2,2024-Q2,Wave 111,4,Manufacturing,50 to 99 employees,3,17.79,11.91,70.3,1.44,0
+2024,Q2,2024-Q2,Wave 111,4,Manufacturing,100 to 249 employees,4,20.68,12.55,66.77,1.45,0
+2024,Q2,2024-Q2,Wave 111,4,Manufacturing,250+ employees,5,23.56,13.18,63.26,1.47,0
+2024,Q2,2024-Q2,Wave 111,4,Human health and social work (private),0 to 9 employees,1,12.59,10.77,76.64,1.4,0
+2024,Q2,2024-Q2,Wave 111,4,Human health and social work (private),10 to 49 employees,2,13.94,11.07,74.99,1.41,0
+2024,Q2,2024-Q2,Wave 111,4,Human health and social work (private),50 to 99 employees,3,16.64,11.66,71.7,1.43,0
+2024,Q2,2024-Q2,Wave 111,4,Human health and social work (private),100 to 249 employees,4,19.34,12.25,68.41,1.45,0
+2024,Q2,2024-Q2,Wave 111,4,Human health and social work (private),250+ employees,5,22.04,12.85,65.11,1.46,0
+2024,Q2,2024-Q2,Wave 111,4,Accommodation and food service activities,0 to 9 employees,1,10.42,10.29,79.29,1.39,0
+2024,Q2,2024-Q2,Wave 111,4,Accommodation and food service activities,10 to 49 employees,2,11.54,10.54,77.92,1.4,0
+2024,Q2,2024-Q2,Wave 111,4,Accommodation and food service activities,50 to 99 employees,3,13.77,11.03,75.2,1.41,0
+2024,Q2,2024-Q2,Wave 111,4,Accommodation and food service activities,100 to 249 employees,4,16.01,11.52,72.47,1.42,0
+2024,Q2,2024-Q2,Wave 111,4,Accommodation and food service activities,250+ employees,5,18.24,12.01,69.75,1.44,0
+2024,Q2,2024-Q2,Wave 111,4,Wholesale and retail trade,0 to 9 employees,1,9.99,10.2,79.81,1.38,0
+2024,Q2,2024-Q2,Wave 111,4,Wholesale and retail trade,10 to 49 employees,2,11.06,10.43,78.51,1.39,0
+2024,Q2,2024-Q2,Wave 111,4,Wholesale and retail trade,50 to 99 employees,3,13.2,10.9,75.9,1.41,0
+2024,Q2,2024-Q2,Wave 111,4,Wholesale and retail trade,100 to 249 employees,4,15.34,11.37,73.29,1.42,0
+2024,Q2,2024-Q2,Wave 111,4,Wholesale and retail trade,250+ employees,5,17.48,11.85,70.67,1.43,0
+2024,Q2,2024-Q2,Wave 111,4,Transportation and storage,0 to 9 employees,1,8.25,9.81,81.94,1.37,0
+2024,Q2,2024-Q2,Wave 111,4,Transportation and storage,10 to 49 employees,2,9.14,10.01,80.85,1.38,0
+2024,Q2,2024-Q2,Wave 111,4,Transportation and storage,50 to 99 employees,3,10.9,10.4,78.7,1.39,0
+2024,Q2,2024-Q2,Wave 111,4,Transportation and storage,100 to 249 employees,4,12.67,10.79,76.54,1.4,0
+2024,Q2,2024-Q2,Wave 111,4,Transportation and storage,250+ employees,5,14.44,11.18,74.38,1.41,0
+2024,Q2,2024-Q2,Wave 111,4,Construction,0 to 9 employees,1,5.65,9.24,85.11,1.36,0
+2024,Q2,2024-Q2,Wave 111,4,Construction,10 to 49 employees,2,6.25,9.38,84.37,1.36,0
+2024,Q2,2024-Q2,Wave 111,4,Construction,50 to 99 employees,3,7.46,9.64,82.9,1.37,0
+2024,Q2,2024-Q2,Wave 111,4,Construction,100 to 249 employees,4,8.67,9.91,81.42,1.38,0
+2024,Q2,2024-Q2,Wave 111,4,Construction,250+ employees,5,9.88,10.17,79.95,1.38,0
+2024,Q3,2024-Q3,Wave 117,5,Information and communication,0 to 9 employees,1,28.5,14.27,57.23,1.51,0
+2024,Q3,2024-Q3,Wave 117,5,Information and communication,10 to 49 employees,2,31.56,14.94,53.5,1.53,0
+2024,Q3,2024-Q3,Wave 117,5,Information and communication,50 to 99 employees,3,37.66,16.29,46.05,1.56,1
+2024,Q3,2024-Q3,Wave 117,5,Information and communication,100 to 249 employees,4,43.77,17.63,38.6,1.6,1
+2024,Q3,2024-Q3,Wave 117,5,Information and communication,250+ employees,5,49.88,18.97,31.15,1.64,1
+2024,Q3,2024-Q3,Wave 117,5,Education (private sector),0 to 9 employees,1,25.06,13.51,61.43,1.48,0
+2024,Q3,2024-Q3,Wave 117,5,Education (private sector),10 to 49 employees,2,27.75,14.11,58.14,1.5,0
+2024,Q3,2024-Q3,Wave 117,5,Education (private sector),50 to 99 employees,3,33.12,15.29,51.59,1.54,0
+2024,Q3,2024-Q3,Wave 117,5,Education (private sector),100 to 249 employees,4,38.49,16.47,45.04,1.57,1
+2024,Q3,2024-Q3,Wave 117,5,Education (private sector),250+ employees,5,43.86,17.65,38.49,1.61,1
+2024,Q3,2024-Q3,Wave 117,5,"Professional, scientific and technical activities",0 to 9 employees,1,23.59,13.19,63.22,1.47,0
+2024,Q3,2024-Q3,Wave 117,5,"Professional, scientific and technical activities",10 to 49 employees,2,26.12,13.75,60.13,1.49,0
+2024,Q3,2024-Q3,Wave 117,5,"Professional, scientific and technical activities",50 to 99 employees,3,31.17,14.86,53.97,1.52,0
+2024,Q3,2024-Q3,Wave 117,5,"Professional, scientific and technical activities",100 to 249 employees,4,36.23,15.97,47.8,1.56,1
+2024,Q3,2024-Q3,Wave 117,5,"Professional, scientific and technical activities",250+ employees,5,41.28,17.08,41.64,1.59,1
+2024,Q3,2024-Q3,Wave 117,5,"Arts, entertainment and recreation",0 to 9 employees,1,20.15,12.43,67.42,1.45,0
+2024,Q3,2024-Q3,Wave 117,5,"Arts, entertainment and recreation",10 to 49 employees,2,22.31,12.91,64.78,1.47,0
+2024,Q3,2024-Q3,Wave 117,5,"Arts, entertainment and recreation",50 to 99 employees,3,26.62,13.86,59.52,1.49,0
+2024,Q3,2024-Q3,Wave 117,5,"Arts, entertainment and recreation",100 to 249 employees,4,30.94,14.81,54.25,1.52,0
+2024,Q3,2024-Q3,Wave 117,5,"Arts, entertainment and recreation",250+ employees,5,35.26,15.76,48.98,1.55,1
+2024,Q3,2024-Q3,Wave 117,5,Administrative and support service activities,0 to 9 employees,1,18.67,12.11,69.22,1.44,0
+2024,Q3,2024-Q3,Wave 117,5,Administrative and support service activities,10 to 49 employees,2,20.68,12.55,66.77,1.45,0
+2024,Q3,2024-Q3,Wave 117,5,Administrative and support service activities,50 to 99 employees,3,24.68,13.43,61.89,1.48,0
+2024,Q3,2024-Q3,Wave 117,5,Administrative and support service activities,100 to 249 employees,4,28.68,14.31,57.01,1.51,0
+2024,Q3,2024-Q3,Wave 117,5,Administrative and support service activities,250+ employees,5,32.68,15.19,52.13,1.53,0
+2024,Q3,2024-Q3,Wave 117,5,Real estate activities,0 to 9 employees,1,17.2,11.78,71.02,1.43,0
+2024,Q3,2024-Q3,Wave 117,5,Real estate activities,10 to 49 employees,2,19.04,12.19,68.77,1.44,0
+2024,Q3,2024-Q3,Wave 117,5,Real estate activities,50 to 99 employees,3,22.73,13,64.27,1.47,0
+2024,Q3,2024-Q3,Wave 117,5,Real estate activities,100 to 249 employees,4,26.41,13.81,59.78,1.49,0
+2024,Q3,2024-Q3,Wave 117,5,Real estate activities,250+ employees,5,30.1,14.62,55.28,1.52,0
+2024,Q3,2024-Q3,Wave 117,5,Other service activities,0 to 9 employees,1,16.22,11.57,72.21,1.43,0
+2024,Q3,2024-Q3,Wave 117,5,Other service activities,10 to 49 employees,2,17.95,11.95,70.1,1.44,0
+2024,Q3,2024-Q3,Wave 117,5,Other service activities,50 to 99 employees,3,21.43,12.71,65.86,1.46,0
+2024,Q3,2024-Q3,Wave 117,5,Other service activities,100 to 249 employees,4,24.9,13.48,61.62,1.48,0
+2024,Q3,2024-Q3,Wave 117,5,Other service activities,250+ employees,5,28.38,14.24,57.38,1.5,0
+2024,Q3,2024-Q3,Wave 117,5,Manufacturing,0 to 9 employees,1,15.23,11.35,73.42,1.42,0
+2024,Q3,2024-Q3,Wave 117,5,Manufacturing,10 to 49 employees,2,16.87,11.71,71.42,1.43,0
+2024,Q3,2024-Q3,Wave 117,5,Manufacturing,50 to 99 employees,3,20.13,12.43,67.44,1.45,0
+2024,Q3,2024-Q3,Wave 117,5,Manufacturing,100 to 249 employees,4,23.4,13.15,63.45,1.47,0
+2024,Q3,2024-Q3,Wave 117,5,Manufacturing,250+ employees,5,26.66,13.87,59.47,1.49,0
+2024,Q3,2024-Q3,Wave 117,5,Human health and social work (private),0 to 9 employees,1,14.25,11.13,74.62,1.41,0
+2024,Q3,2024-Q3,Wave 117,5,Human health and social work (private),10 to 49 employees,2,15.78,11.47,72.75,1.42,0
+2024,Q3,2024-Q3,Wave 117,5,Human health and social work (private),50 to 99 employees,3,18.83,12.14,69.03,1.44,0
+2024,Q3,2024-Q3,Wave 117,5,Human health and social work (private),100 to 249 employees,4,21.89,12.82,65.29,1.46,0
+2024,Q3,2024-Q3,Wave 117,5,Human health and social work (private),250+ employees,5,24.94,13.49,61.57,1.48,0
+2024,Q3,2024-Q3,Wave 117,5,Accommodation and food service activities,0 to 9 employees,1,11.79,10.59,77.62,1.4,0
+2024,Q3,2024-Q3,Wave 117,5,Accommodation and food service activities,10 to 49 employees,2,13.06,10.87,76.07,1.4,0
+2024,Q3,2024-Q3,Wave 117,5,Accommodation and food service activities,50 to 99 employees,3,15.59,11.43,72.98,1.42,0
+2024,Q3,2024-Q3,Wave 117,5,Accommodation and food service activities,100 to 249 employees,4,18.11,11.98,69.91,1.44,0
+2024,Q3,2024-Q3,Wave 117,5,Accommodation and food service activities,250+ employees,5,20.64,12.54,66.82,1.45,0
+2024,Q3,2024-Q3,Wave 117,5,Wholesale and retail trade,0 to 9 employees,1,11.3,10.49,78.21,1.39,0
+2024,Q3,2024-Q3,Wave 117,5,Wholesale and retail trade,10 to 49 employees,2,12.51,10.75,76.74,1.4,0
+2024,Q3,2024-Q3,Wave 117,5,Wholesale and retail trade,50 to 99 employees,3,14.94,11.29,73.77,1.42,0
+2024,Q3,2024-Q3,Wave 117,5,Wholesale and retail trade,100 to 249 employees,4,17.36,11.82,70.82,1.43,0
+2024,Q3,2024-Q3,Wave 117,5,Wholesale and retail trade,250+ employees,5,19.78,12.35,67.87,1.45,0
+2024,Q3,2024-Q3,Wave 117,5,Transportation and storage,0 to 9 employees,1,9.34,10.05,80.61,1.38,0
+2024,Q3,2024-Q3,Wave 117,5,Transportation and storage,10 to 49 employees,2,10.34,10.27,79.39,1.39,0
+2024,Q3,2024-Q3,Wave 117,5,Transportation and storage,50 to 99 employees,3,12.34,10.71,76.95,1.4,0
+2024,Q3,2024-Q3,Wave 117,5,Transportation and storage,100 to 249 employees,4,14.34,11.15,74.51,1.41,0
+2024,Q3,2024-Q3,Wave 117,5,Transportation and storage,250+ employees,5,16.34,11.59,72.07,1.43,0
+2024,Q3,2024-Q3,Wave 117,5,Construction,0 to 9 employees,1,6.39,9.41,84.2,1.36,0
+2024,Q3,2024-Q3,Wave 117,5,Construction,10 to 49 employees,2,7.07,9.56,83.37,1.37,0
+2024,Q3,2024-Q3,Wave 117,5,Construction,50 to 99 employees,3,8.44,9.86,81.7,1.37,0
+2024,Q3,2024-Q3,Wave 117,5,Construction,100 to 249 employees,4,9.81,10.16,80.03,1.38,0
+2024,Q3,2024-Q3,Wave 117,5,Construction,250+ employees,5,11.18,10.46,78.36,1.39,0
+2024,Q4,2024-Q4,Wave 123,6,Information and communication,0 to 9 employees,1,31.82,15,53.18,1.53,0
+2024,Q4,2024-Q4,Wave 123,6,Information and communication,10 to 49 employees,2,35.23,15.75,49.02,1.55,1
+2024,Q4,2024-Q4,Wave 123,6,Information and communication,50 to 99 employees,3,42.04,17.25,40.71,1.59,1
+2024,Q4,2024-Q4,Wave 123,6,Information and communication,100 to 249 employees,4,48.86,18.75,32.39,1.64,1
+2024,Q4,2024-Q4,Wave 123,6,Information and communication,250+ employees,5,55.68,20.25,24.07,1.68,1
+2024,Q4,2024-Q4,Wave 123,6,Education (private sector),0 to 9 employees,1,27.98,14.16,57.86,1.5,0
+2024,Q4,2024-Q4,Wave 123,6,Education (private sector),10 to 49 employees,2,30.97,14.81,54.22,1.52,0
+2024,Q4,2024-Q4,Wave 123,6,Education (private sector),50 to 99 employees,3,36.97,16.13,46.9,1.56,1
+2024,Q4,2024-Q4,Wave 123,6,Education (private sector),100 to 249 employees,4,42.96,17.45,39.59,1.6,1
+2024,Q4,2024-Q4,Wave 123,6,Education (private sector),250+ employees,5,48.96,18.77,32.27,1.64,1
+2024,Q4,2024-Q4,Wave 123,6,"Professional, scientific and technical activities",0 to 9 employees,1,26.33,13.79,59.88,1.49,0
+2024,Q4,2024-Q4,Wave 123,6,"Professional, scientific and technical activities",10 to 49 employees,2,29.15,14.41,56.44,1.51,0
+2024,Q4,2024-Q4,Wave 123,6,"Professional, scientific and technical activities",50 to 99 employees,3,34.8,15.66,49.54,1.55,0
+2024,Q4,2024-Q4,Wave 123,6,"Professional, scientific and technical activities",100 to 249 employees,4,40.44,16.9,42.66,1.58,1
+2024,Q4,2024-Q4,Wave 123,6,"Professional, scientific and technical activities",250+ employees,5,46.08,18.14,35.78,1.62,1
+2024,Q4,2024-Q4,Wave 123,6,"Arts, entertainment and recreation",0 to 9 employees,1,22.49,12.95,64.56,1.47,0
+2024,Q4,2024-Q4,Wave 123,6,"Arts, entertainment and recreation",10 to 49 employees,2,24.9,13.48,61.62,1.48,0
+2024,Q4,2024-Q4,Wave 123,6,"Arts, entertainment and recreation",50 to 99 employees,3,29.72,14.54,55.74,1.51,0
+2024,Q4,2024-Q4,Wave 123,6,"Arts, entertainment and recreation",100 to 249 employees,4,34.54,15.6,49.86,1.54,0
+2024,Q4,2024-Q4,Wave 123,6,"Arts, entertainment and recreation",250+ employees,5,39.36,16.66,43.98,1.58,1
+2024,Q4,2024-Q4,Wave 123,6,Administrative and support service activities,0 to 9 employees,1,20.85,12.59,66.56,1.46,0
+2024,Q4,2024-Q4,Wave 123,6,Administrative and support service activities,10 to 49 employees,2,23.08,13.08,63.84,1.47,0
+2024,Q4,2024-Q4,Wave 123,6,Administrative and support service activities,50 to 99 employees,3,27.55,14.06,58.39,1.5,0
+2024,Q4,2024-Q4,Wave 123,6,Administrative and support service activities,100 to 249 employees,4,32.01,15.04,52.95,1.53,0
+2024,Q4,2024-Q4,Wave 123,6,Administrative and support service activities,250+ employees,5,36.48,16.03,47.49,1.56,1
+2024,Q4,2024-Q4,Wave 123,6,Real estate activities,0 to 9 employees,1,19.2,12.22,68.58,1.44,0
+2024,Q4,2024-Q4,Wave 123,6,Real estate activities,10 to 49 employees,2,21.26,12.68,66.06,1.46,0
+2024,Q4,2024-Q4,Wave 123,6,Real estate activities,50 to 99 employees,3,25.37,13.58,61.05,1.48,0
+2024,Q4,2024-Q4,Wave 123,6,Real estate activities,100 to 249 employees,4,29.49,14.49,56.02,1.51,0
+2024,Q4,2024-Q4,Wave 123,6,Real estate activities,250+ employees,5,33.6,15.39,51.01,1.54,0
+2024,Q4,2024-Q4,Wave 123,6,Other service activities,0 to 9 employees,1,18.1,11.98,69.92,1.44,0
+2024,Q4,2024-Q4,Wave 123,6,Other service activities,10 to 49 employees,2,20.04,12.41,67.55,1.45,0
+2024,Q4,2024-Q4,Wave 123,6,Other service activities,50 to 99 employees,3,23.92,13.26,62.82,1.48,0
+2024,Q4,2024-Q4,Wave 123,6,Other service activities,100 to 249 employees,4,27.8,14.12,58.08,1.5,0
+2024,Q4,2024-Q4,Wave 123,6,Other service activities,250+ employees,5,31.68,14.97,53.35,1.53,0
+2024,Q4,2024-Q4,Wave 123,6,Manufacturing,0 to 9 employees,1,17.01,11.74,71.25,1.43,0
+2024,Q4,2024-Q4,Wave 123,6,Manufacturing,10 to 49 employees,2,18.83,12.14,69.03,1.44,0
+2024,Q4,2024-Q4,Wave 123,6,Manufacturing,50 to 99 employees,3,22.47,12.94,64.59,1.47,0
+2024,Q4,2024-Q4,Wave 123,6,Manufacturing,100 to 249 employees,4,26.12,13.75,60.13,1.49,0
+2024,Q4,2024-Q4,Wave 123,6,Manufacturing,250+ employees,5,29.76,14.55,55.69,1.51,0
+2024,Q4,2024-Q4,Wave 123,6,Human health and social work (private),0 to 9 employees,1,15.91,11.5,72.59,1.42,0
+2024,Q4,2024-Q4,Wave 123,6,Human health and social work (private),10 to 49 employees,2,17.61,11.87,70.52,1.43,0
+2024,Q4,2024-Q4,Wave 123,6,Human health and social work (private),50 to 99 employees,3,21.02,12.62,66.36,1.46,0
+2024,Q4,2024-Q4,Wave 123,6,Human health and social work (private),100 to 249 employees,4,24.43,13.37,62.2,1.48,0
+2024,Q4,2024-Q4,Wave 123,6,Human health and social work (private),250+ employees,5,27.84,14.12,58.04,1.5,0
+2024,Q4,2024-Q4,Wave 123,6,Accommodation and food service activities,0 to 9 employees,1,13.17,10.9,75.93,1.41,0
+2024,Q4,2024-Q4,Wave 123,6,Accommodation and food service activities,10 to 49 employees,2,14.58,11.21,74.21,1.41,0
+2024,Q4,2024-Q4,Wave 123,6,Accommodation and food service activities,50 to 99 employees,3,17.4,11.83,70.77,1.43,0
+2024,Q4,2024-Q4,Wave 123,6,Accommodation and food service activities,100 to 249 employees,4,20.22,12.45,67.33,1.45,0
+2024,Q4,2024-Q4,Wave 123,6,Accommodation and food service activities,250+ employees,5,23.04,13.07,63.89,1.47,0
+2024,Q4,2024-Q4,Wave 123,6,Wholesale and retail trade,0 to 9 employees,1,12.62,10.78,76.6,1.4,0
+2024,Q4,2024-Q4,Wave 123,6,Wholesale and retail trade,10 to 49 employees,2,13.97,11.07,74.96,1.41,0
+2024,Q4,2024-Q4,Wave 123,6,Wholesale and retail trade,50 to 99 employees,3,16.67,11.67,71.66,1.43,0
+2024,Q4,2024-Q4,Wave 123,6,Wholesale and retail trade,100 to 249 employees,4,19.38,12.26,68.36,1.45,0
+2024,Q4,2024-Q4,Wave 123,6,Wholesale and retail trade,250+ employees,5,22.08,12.86,65.06,1.46,0
+2024,Q4,2024-Q4,Wave 123,6,Transportation and storage,0 to 9 employees,1,10.42,10.29,79.29,1.39,0
+2024,Q4,2024-Q4,Wave 123,6,Transportation and storage,10 to 49 employees,2,11.54,10.54,77.92,1.4,0
+2024,Q4,2024-Q4,Wave 123,6,Transportation and storage,50 to 99 employees,3,13.77,11.03,75.2,1.41,0
+2024,Q4,2024-Q4,Wave 123,6,Transportation and storage,100 to 249 employees,4,16.01,11.52,72.47,1.42,0
+2024,Q4,2024-Q4,Wave 123,6,Transportation and storage,250+ employees,5,18.24,12.01,69.75,1.44,0
+2024,Q4,2024-Q4,Wave 123,6,Construction,0 to 9 employees,1,7.13,9.57,83.3,1.37,0
+2024,Q4,2024-Q4,Wave 123,6,Construction,10 to 49 employees,2,7.9,9.74,82.36,1.37,0
+2024,Q4,2024-Q4,Wave 123,6,Construction,50 to 99 employees,3,9.42,10.07,80.51,1.38,0
+2024,Q4,2024-Q4,Wave 123,6,Construction,100 to 249 employees,4,10.95,10.41,78.64,1.39,0
+2024,Q4,2024-Q4,Wave 123,6,Construction,250+ employees,5,12.48,10.75,76.77,1.4,0
+2025,Q1,2025-Q1,Wave 129,7,Information and communication,0 to 9 employees,1,35.13,15.73,49.14,1.55,1
+2025,Q1,2025-Q1,Wave 129,7,Information and communication,10 to 49 employees,2,38.9,16.56,44.54,1.57,1
+2025,Q1,2025-Q1,Wave 129,7,Information and communication,50 to 99 employees,3,46.42,18.21,35.37,1.62,1
+2025,Q1,2025-Q1,Wave 129,7,Information and communication,100 to 249 employees,4,53.95,19.87,26.18,1.67,1
+2025,Q1,2025-Q1,Wave 129,7,Information and communication,250+ employees,5,61.48,21.53,16.99,1.72,1
+2025,Q1,2025-Q1,Wave 129,7,Education (private sector),0 to 9 employees,1,30.89,14.8,54.31,1.52,0
+2025,Q1,2025-Q1,Wave 129,7,Education (private sector),10 to 49 employees,2,34.2,15.52,50.28,1.54,0
+2025,Q1,2025-Q1,Wave 129,7,Education (private sector),50 to 99 employees,3,40.82,16.98,42.2,1.59,1
+2025,Q1,2025-Q1,Wave 129,7,Education (private sector),100 to 249 employees,4,47.44,18.44,34.12,1.63,1
+2025,Q1,2025-Q1,Wave 129,7,Education (private sector),250+ employees,5,54.06,19.89,26.05,1.67,1
+2025,Q1,2025-Q1,Wave 129,7,"Professional, scientific and technical activities",0 to 9 employees,1,29.07,14.4,56.53,1.51,0
+2025,Q1,2025-Q1,Wave 129,7,"Professional, scientific and technical activities",10 to 49 employees,2,32.19,15.08,52.73,1.53,0
+2025,Q1,2025-Q1,Wave 129,7,"Professional, scientific and technical activities",50 to 99 employees,3,38.42,16.45,45.13,1.57,1
+2025,Q1,2025-Q1,Wave 129,7,"Professional, scientific and technical activities",100 to 249 employees,4,44.65,17.82,37.53,1.61,1
+2025,Q1,2025-Q1,Wave 129,7,"Professional, scientific and technical activities",250+ employees,5,50.88,19.19,29.93,1.65,1
+2025,Q1,2025-Q1,Wave 129,7,"Arts, entertainment and recreation",0 to 9 employees,1,24.83,13.46,61.71,1.48,0
+2025,Q1,2025-Q1,Wave 129,7,"Arts, entertainment and recreation",10 to 49 employees,2,27.5,14.05,58.45,1.5,0
+2025,Q1,2025-Q1,Wave 129,7,"Arts, entertainment and recreation",50 to 99 employees,3,32.82,15.22,51.96,1.53,0
+2025,Q1,2025-Q1,Wave 129,7,"Arts, entertainment and recreation",100 to 249 employees,4,38.14,16.39,45.47,1.57,1
+2025,Q1,2025-Q1,Wave 129,7,"Arts, entertainment and recreation",250+ employees,5,43.46,17.56,38.98,1.6,1
+2025,Q1,2025-Q1,Wave 129,7,Administrative and support service activities,0 to 9 employees,1,23.02,13.06,63.92,1.47,0
+2025,Q1,2025-Q1,Wave 129,7,Administrative and support service activities,10 to 49 employees,2,25.48,13.61,60.91,1.49,0
+2025,Q1,2025-Q1,Wave 129,7,Administrative and support service activities,50 to 99 employees,3,30.42,14.69,54.89,1.52,0
+2025,Q1,2025-Q1,Wave 129,7,Administrative and support service activities,100 to 249 employees,4,35.35,15.78,48.87,1.55,1
+2025,Q1,2025-Q1,Wave 129,7,Administrative and support service activities,250+ employees,5,40.28,16.86,42.86,1.58,1
+2025,Q1,2025-Q1,Wave 129,7,Real estate activities,0 to 9 employees,1,21.2,12.66,66.14,1.46,0
+2025,Q1,2025-Q1,Wave 129,7,Real estate activities,10 to 49 employees,2,23.47,13.16,63.37,1.47,0
+2025,Q1,2025-Q1,Wave 129,7,Real estate activities,50 to 99 employees,3,28.01,14.16,57.83,1.5,0
+2025,Q1,2025-Q1,Wave 129,7,Real estate activities,100 to 249 employees,4,32.56,15.16,52.28,1.53,0
+2025,Q1,2025-Q1,Wave 129,7,Real estate activities,250+ employees,5,37.1,16.16,46.74,1.56,1
+2025,Q1,2025-Q1,Wave 129,7,Other service activities,0 to 9 employees,1,19.99,12.4,67.61,1.45,0
+2025,Q1,2025-Q1,Wave 129,7,Other service activities,10 to 49 employees,2,22.13,12.87,65,1.46,0
+2025,Q1,2025-Q1,Wave 129,7,Other service activities,50 to 99 employees,3,26.41,13.81,59.78,1.49,0
+2025,Q1,2025-Q1,Wave 129,7,Other service activities,100 to 249 employees,4,30.7,14.75,54.55,1.52,0
+2025,Q1,2025-Q1,Wave 129,7,Other service activities,250+ employees,5,34.98,15.7,49.32,1.55,0
+2025,Q1,2025-Q1,Wave 129,7,Manufacturing,0 to 9 employees,1,18.78,12.13,69.09,1.44,0
+2025,Q1,2025-Q1,Wave 129,7,Manufacturing,10 to 49 employees,2,20.79,12.57,66.64,1.46,0
+2025,Q1,2025-Q1,Wave 129,7,Manufacturing,50 to 99 employees,3,24.81,13.46,61.73,1.48,0
+2025,Q1,2025-Q1,Wave 129,7,Manufacturing,100 to 249 employees,4,28.84,14.34,56.82,1.51,0
+2025,Q1,2025-Q1,Wave 129,7,Manufacturing,250+ employees,5,32.86,15.23,51.91,1.53,0
+2025,Q1,2025-Q1,Wave 129,7,Human health and social work (private),0 to 9 employees,1,17.57,11.87,70.56,1.43,0
+2025,Q1,2025-Q1,Wave 129,7,Human health and social work (private),10 to 49 employees,2,19.45,12.28,68.27,1.45,0
+2025,Q1,2025-Q1,Wave 129,7,Human health and social work (private),50 to 99 employees,3,23.21,13.11,63.68,1.47,0
+2025,Q1,2025-Q1,Wave 129,7,Human health and social work (private),100 to 249 employees,4,26.98,13.94,59.08,1.5,0
+2025,Q1,2025-Q1,Wave 129,7,Human health and social work (private),250+ employees,5,30.74,14.76,54.5,1.52,0
+2025,Q1,2025-Q1,Wave 129,7,Accommodation and food service activities,0 to 9 employees,1,14.54,11.2,74.26,1.41,0
+2025,Q1,2025-Q1,Wave 129,7,Accommodation and food service activities,10 to 49 employees,2,16.09,11.54,72.37,1.42,0
+2025,Q1,2025-Q1,Wave 129,7,Accommodation and food service activities,50 to 99 employees,3,19.21,12.23,68.56,1.44,0
+2025,Q1,2025-Q1,Wave 129,7,Accommodation and food service activities,100 to 249 employees,4,22.32,12.91,64.77,1.47,0
+2025,Q1,2025-Q1,Wave 129,7,Accommodation and food service activities,250+ employees,5,25.44,13.6,60.96,1.49,0
+2025,Q1,2025-Q1,Wave 129,7,Wholesale and retail trade,0 to 9 employees,1,13.93,11.06,75.01,1.41,0
+2025,Q1,2025-Q1,Wave 129,7,Wholesale and retail trade,10 to 49 employees,2,15.42,11.39,73.19,1.42,0
+2025,Q1,2025-Q1,Wave 129,7,Wholesale and retail trade,50 to 99 employees,3,18.41,12.05,69.54,1.44,0
+2025,Q1,2025-Q1,Wave 129,7,Wholesale and retail trade,100 to 249 employees,4,21.39,12.71,65.9,1.46,0
+2025,Q1,2025-Q1,Wave 129,7,Wholesale and retail trade,250+ employees,5,24.38,13.36,62.26,1.48,0
+2025,Q1,2025-Q1,Wave 129,7,Transportation and storage,0 to 9 employees,1,11.51,10.53,77.96,1.39,0
+2025,Q1,2025-Q1,Wave 129,7,Transportation and storage,10 to 49 employees,2,12.74,10.8,76.46,1.4,0
+2025,Q1,2025-Q1,Wave 129,7,Transportation and storage,50 to 99 employees,3,15.21,11.35,73.44,1.42,0
+2025,Q1,2025-Q1,Wave 129,7,Transportation and storage,100 to 249 employees,4,17.67,11.89,70.44,1.43,0
+2025,Q1,2025-Q1,Wave 129,7,Transportation and storage,250+ employees,5,20.14,12.43,67.43,1.45,0
+2025,Q1,2025-Q1,Wave 129,7,Construction,0 to 9 employees,1,7.87,9.73,82.4,1.37,0
+2025,Q1,2025-Q1,Wave 129,7,Construction,10 to 49 employees,2,8.72,9.92,81.36,1.38,0
+2025,Q1,2025-Q1,Wave 129,7,Construction,50 to 99 employees,3,10.41,10.29,79.3,1.39,0
+2025,Q1,2025-Q1,Wave 129,7,Construction,100 to 249 employees,4,12.09,10.66,77.25,1.4,0
+2025,Q1,2025-Q1,Wave 129,7,Construction,250+ employees,5,13.78,11.03,75.19,1.41,0
+2025,Q2,2025-Q2,Wave 135,8,Information and communication,0 to 9 employees,1,38.45,16.46,45.09,1.57,1
+2025,Q2,2025-Q2,Wave 135,8,Information and communication,10 to 49 employees,2,42.56,17.36,40.08,1.6,1
+2025,Q2,2025-Q2,Wave 135,8,Information and communication,50 to 99 employees,3,50.8,19.18,30.02,1.65,1
+2025,Q2,2025-Q2,Wave 135,8,Information and communication,100 to 249 employees,4,59.04,20.99,19.97,1.7,1
+2025,Q2,2025-Q2,Wave 135,8,Information and communication,250+ employees,5,67.28,22.8,9.92,1.76,1
+2025,Q2,2025-Q2,Wave 135,8,Education (private sector),0 to 9 employees,1,33.81,15.44,50.75,1.54,0
+2025,Q2,2025-Q2,Wave 135,8,Education (private sector),10 to 49 employees,2,37.43,16.23,46.34,1.56,1
+2025,Q2,2025-Q2,Wave 135,8,Education (private sector),50 to 99 employees,3,44.67,17.83,37.5,1.61,1
+2025,Q2,2025-Q2,Wave 135,8,Education (private sector),100 to 249 employees,4,51.92,19.42,28.66,1.66,1
+2025,Q2,2025-Q2,Wave 135,8,Education (private sector),250+ employees,5,59.16,21.02,19.82,1.7,1
+2025,Q2,2025-Q2,Wave 135,8,"Professional, scientific and technical activities",0 to 9 employees,1,31.82,15,53.18,1.53,0
+2025,Q2,2025-Q2,Wave 135,8,"Professional, scientific and technical activities",10 to 49 employees,2,35.23,15.75,49.02,1.55,1
+2025,Q2,2025-Q2,Wave 135,8,"Professional, scientific and technical activities",50 to 99 employees,3,42.04,17.25,40.71,1.59,1
+2025,Q2,2025-Q2,Wave 135,8,"Professional, scientific and technical activities",100 to 249 employees,4,48.86,18.75,32.39,1.64,1
+2025,Q2,2025-Q2,Wave 135,8,"Professional, scientific and technical activities",250+ employees,5,55.68,20.25,24.07,1.68,1
+2025,Q2,2025-Q2,Wave 135,8,"Arts, entertainment and recreation",0 to 9 employees,1,27.18,13.98,58.84,1.5,0
+2025,Q2,2025-Q2,Wave 135,8,"Arts, entertainment and recreation",10 to 49 employees,2,30.09,14.62,55.29,1.52,0
+2025,Q2,2025-Q2,Wave 135,8,"Arts, entertainment and recreation",50 to 99 employees,3,35.91,15.9,48.19,1.55,1
+2025,Q2,2025-Q2,Wave 135,8,"Arts, entertainment and recreation",100 to 249 employees,4,41.74,17.18,41.08,1.59,1
+2025,Q2,2025-Q2,Wave 135,8,"Arts, entertainment and recreation",250+ employees,5,47.56,18.46,33.98,1.63,1
+2025,Q2,2025-Q2,Wave 135,8,Administrative and support service activities,0 to 9 employees,1,25.19,13.54,61.27,1.48,0
+2025,Q2,2025-Q2,Wave 135,8,Administrative and support service activities,10 to 49 employees,2,27.89,14.14,57.97,1.5,0
+2025,Q2,2025-Q2,Wave 135,8,Administrative and support service activities,50 to 99 employees,3,33.28,15.32,51.4,1.54,0
+2025,Q2,2025-Q2,Wave 135,8,Administrative and support service activities,100 to 249 employees,4,38.68,16.51,44.81,1.57,1
+2025,Q2,2025-Q2,Wave 135,8,Administrative and support service activities,250+ employees,5,44.08,17.7,38.22,1.61,1
+2025,Q2,2025-Q2,Wave 135,8,Real estate activities,0 to 9 employees,1,23.2,13.1,63.7,1.47,0
+2025,Q2,2025-Q2,Wave 135,8,Real estate activities,10 to 49 employees,2,25.69,13.65,60.66,1.49,0
+2025,Q2,2025-Q2,Wave 135,8,Real estate activities,50 to 99 employees,3,30.66,14.75,54.59,1.52,0
+2025,Q2,2025-Q2,Wave 135,8,Real estate activities,100 to 249 employees,4,35.63,15.84,48.53,1.55,1
+2025,Q2,2025-Q2,Wave 135,8,Real estate activities,250+ employees,5,40.6,16.93,42.47,1.58,1
+2025,Q2,2025-Q2,Wave 135,8,Other service activities,0 to 9 employees,1,21.87,12.81,65.32,1.46,0
+2025,Q2,2025-Q2,Wave 135,8,Other service activities,10 to 49 employees,2,24.22,13.33,62.45,1.48,0
+2025,Q2,2025-Q2,Wave 135,8,Other service activities,50 to 99 employees,3,28.91,14.36,56.73,1.51,0
+2025,Q2,2025-Q2,Wave 135,8,Other service activities,100 to 249 employees,4,33.59,15.39,51.02,1.54,0
+2025,Q2,2025-Q2,Wave 135,8,Other service activities,250+ employees,5,38.28,16.42,45.3,1.57,1
+2025,Q2,2025-Q2,Wave 135,8,Manufacturing,0 to 9 employees,1,20.55,12.52,66.93,1.45,0
+2025,Q2,2025-Q2,Wave 135,8,Manufacturing,10 to 49 employees,2,22.75,13,64.25,1.47,0
+2025,Q2,2025-Q2,Wave 135,8,Manufacturing,50 to 99 employees,3,27.15,13.97,58.88,1.5,0
+2025,Q2,2025-Q2,Wave 135,8,Manufacturing,100 to 249 employees,4,31.56,14.94,53.5,1.53,0
+2025,Q2,2025-Q2,Wave 135,8,Manufacturing,250+ employees,5,35.96,15.91,48.13,1.55,1
+2025,Q2,2025-Q2,Wave 135,8,Human health and social work (private),0 to 9 employees,1,19.22,12.23,68.55,1.44,0
+2025,Q2,2025-Q2,Wave 135,8,Human health and social work (private),10 to 49 employees,2,21.28,12.68,66.04,1.46,0
+2025,Q2,2025-Q2,Wave 135,8,Human health and social work (private),50 to 99 employees,3,25.4,13.59,61.01,1.49,0
+2025,Q2,2025-Q2,Wave 135,8,Human health and social work (private),100 to 249 employees,4,29.52,14.49,55.99,1.51,0
+2025,Q2,2025-Q2,Wave 135,8,Human health and social work (private),250+ employees,5,33.64,15.4,50.96,1.54,0
+2025,Q2,2025-Q2,Wave 135,8,Accommodation and food service activities,0 to 9 employees,1,15.91,11.5,72.59,1.42,0
+2025,Q2,2025-Q2,Wave 135,8,Accommodation and food service activities,10 to 49 employees,2,17.61,11.87,70.52,1.43,0
+2025,Q2,2025-Q2,Wave 135,8,Accommodation and food service activities,50 to 99 employees,3,21.02,12.62,66.36,1.46,0
+2025,Q2,2025-Q2,Wave 135,8,Accommodation and food service activities,100 to 249 employees,4,24.43,13.37,62.2,1.48,0
+2025,Q2,2025-Q2,Wave 135,8,Accommodation and food service activities,250+ employees,5,27.84,14.12,58.04,1.5,0
+2025,Q2,2025-Q2,Wave 135,8,Wholesale and retail trade,0 to 9 employees,1,15.25,11.36,73.39,1.42,0
+2025,Q2,2025-Q2,Wave 135,8,Wholesale and retail trade,10 to 49 employees,2,16.88,11.71,71.41,1.43,0
+2025,Q2,2025-Q2,Wave 135,8,Wholesale and retail trade,50 to 99 employees,3,20.15,12.43,67.42,1.45,0
+2025,Q2,2025-Q2,Wave 135,8,Wholesale and retail trade,100 to 249 employees,4,23.41,13.15,63.44,1.47,0
+2025,Q2,2025-Q2,Wave 135,8,Wholesale and retail trade,250+ employees,5,26.68,13.87,59.45,1.49,0
+2025,Q2,2025-Q2,Wave 135,8,Transportation and storage,0 to 9 employees,1,12.59,10.77,76.64,1.4,0
+2025,Q2,2025-Q2,Wave 135,8,Transportation and storage,10 to 49 employees,2,13.94,11.07,74.99,1.41,0
+2025,Q2,2025-Q2,Wave 135,8,Transportation and storage,50 to 99 employees,3,16.64,11.66,71.7,1.43,0
+2025,Q2,2025-Q2,Wave 135,8,Transportation and storage,100 to 249 employees,4,19.34,12.25,68.41,1.45,0
+2025,Q2,2025-Q2,Wave 135,8,Transportation and storage,250+ employees,5,22.04,12.85,65.11,1.46,0
+2025,Q2,2025-Q2,Wave 135,8,Construction,0 to 9 employees,1,8.62,9.9,81.48,1.38,0
+2025,Q2,2025-Q2,Wave 135,8,Construction,10 to 49 employees,2,9.54,10.1,80.36,1.38,0
+2025,Q2,2025-Q2,Wave 135,8,Construction,50 to 99 employees,3,11.39,10.51,78.1,1.39,0
+2025,Q2,2025-Q2,Wave 135,8,Construction,100 to 249 employees,4,13.23,10.91,75.86,1.41,0
+2025,Q2,2025-Q2,Wave 135,8,Construction,250+ employees,5,15.08,11.32,73.6,1.42,0
+2025,Q3,2025-Q3,Wave 141,9,Information and communication,0 to 9 employees,1,41.1,17.04,41.86,1.59,1
+2025,Q3,2025-Q3,Wave 141,9,Information and communication,10 to 49 employees,2,45.5,18.01,36.49,1.62,1
+2025,Q3,2025-Q3,Wave 141,9,Information and communication,50 to 99 employees,3,54.31,19.95,25.74,1.67,1
+2025,Q3,2025-Q3,Wave 141,9,Information and communication,100 to 249 employees,4,63.11,21.88,15.01,1.73,1
+2025,Q3,2025-Q3,Wave 141,9,Information and communication,250+ employees,5,71.92,23.82,4.26,1.79,1
+2025,Q3,2025-Q3,Wave 141,9,Education (private sector),0 to 9 employees,1,36.14,15.95,47.91,1.55,1
+2025,Q3,2025-Q3,Wave 141,9,Education (private sector),10 to 49 employees,2,40.01,16.8,43.19,1.58,1
+2025,Q3,2025-Q3,Wave 141,9,Education (private sector),50 to 99 employees,3,47.75,18.51,33.74,1.63,1
+2025,Q3,2025-Q3,Wave 141,9,Education (private sector),100 to 249 employees,4,55.5,20.21,24.29,1.68,1
+2025,Q3,2025-Q3,Wave 141,9,Education (private sector),250+ employees,5,63.24,21.91,14.85,1.73,1
+2025,Q3,2025-Q3,Wave 141,9,"Professional, scientific and technical activities",0 to 9 employees,1,34.01,15.48,50.51,1.54,0
+2025,Q3,2025-Q3,Wave 141,9,"Professional, scientific and technical activities",10 to 49 employees,2,37.66,16.29,46.05,1.56,1
+2025,Q3,2025-Q3,Wave 141,9,"Professional, scientific and technical activities",50 to 99 employees,3,44.94,17.89,37.17,1.61,1
+2025,Q3,2025-Q3,Wave 141,9,"Professional, scientific and technical activities",100 to 249 employees,4,52.23,19.49,28.28,1.66,1
+2025,Q3,2025-Q3,Wave 141,9,"Professional, scientific and technical activities",250+ employees,5,59.52,21.09,19.39,1.71,1
+2025,Q3,2025-Q3,Wave 141,9,"Arts, entertainment and recreation",0 to 9 employees,1,29.05,14.39,56.56,1.51,0
+2025,Q3,2025-Q3,Wave 141,9,"Arts, entertainment and recreation",10 to 49 employees,2,32.16,15.08,52.76,1.53,0
+2025,Q3,2025-Q3,Wave 141,9,"Arts, entertainment and recreation",50 to 99 employees,3,38.39,16.45,45.16,1.57,1
+2025,Q3,2025-Q3,Wave 141,9,"Arts, entertainment and recreation",100 to 249 employees,4,44.61,17.81,37.58,1.61,1
+2025,Q3,2025-Q3,Wave 141,9,"Arts, entertainment and recreation",250+ employees,5,50.84,19.18,29.98,1.65,1
+2025,Q3,2025-Q3,Wave 141,9,Administrative and support service activities,0 to 9 employees,1,26.93,13.92,59.15,1.5,0
+2025,Q3,2025-Q3,Wave 141,9,Administrative and support service activities,10 to 49 employees,2,29.81,14.56,55.63,1.51,0
+2025,Q3,2025-Q3,Wave 141,9,Administrative and support service activities,50 to 99 employees,3,35.58,15.83,48.59,1.55,1
+2025,Q3,2025-Q3,Wave 141,9,Administrative and support service activities,100 to 249 employees,4,41.35,17.1,41.55,1.59,1
+2025,Q3,2025-Q3,Wave 141,9,Administrative and support service activities,250+ employees,5,47.12,18.37,34.51,1.63,1
+2025,Q3,2025-Q3,Wave 141,9,Real estate activities,0 to 9 employees,1,24.8,13.46,61.74,1.48,0
+2025,Q3,2025-Q3,Wave 141,9,Real estate activities,10 to 49 employees,2,27.46,14.04,58.5,1.5,0
+2025,Q3,2025-Q3,Wave 141,9,Real estate activities,50 to 99 employees,3,32.77,15.21,52.02,1.53,0
+2025,Q3,2025-Q3,Wave 141,9,Real estate activities,100 to 249 employees,4,38.09,16.38,45.53,1.57,1
+2025,Q3,2025-Q3,Wave 141,9,Real estate activities,250+ employees,5,43.4,17.55,39.05,1.6,1
+2025,Q3,2025-Q3,Wave 141,9,Other service activities,0 to 9 employees,1,23.38,13.14,63.48,1.47,0
+2025,Q3,2025-Q3,Wave 141,9,Other service activities,10 to 49 employees,2,25.89,13.7,60.41,1.49,0
+2025,Q3,2025-Q3,Wave 141,9,Other service activities,50 to 99 employees,3,30.9,14.8,54.3,1.52,0
+2025,Q3,2025-Q3,Wave 141,9,Other service activities,100 to 249 employees,4,35.91,15.9,48.19,1.55,1
+2025,Q3,2025-Q3,Wave 141,9,Other service activities,250+ employees,5,40.92,17,42.08,1.59,1
+2025,Q3,2025-Q3,Wave 141,9,Manufacturing,0 to 9 employees,1,21.97,12.83,65.2,1.46,0
+2025,Q3,2025-Q3,Wave 141,9,Manufacturing,10 to 49 employees,2,24.32,13.35,62.33,1.48,0
+2025,Q3,2025-Q3,Wave 141,9,Manufacturing,50 to 99 employees,3,29.03,14.39,56.58,1.51,0
+2025,Q3,2025-Q3,Wave 141,9,Manufacturing,100 to 249 employees,4,33.73,15.42,50.85,1.54,0
+2025,Q3,2025-Q3,Wave 141,9,Manufacturing,250+ employees,5,38.44,16.46,45.1,1.57,1
+2025,Q3,2025-Q3,Wave 141,9,Human health and social work (private),0 to 9 employees,1,20.55,12.52,66.93,1.45,0
+2025,Q3,2025-Q3,Wave 141,9,Human health and social work (private),10 to 49 employees,2,22.75,13,64.25,1.47,0
+2025,Q3,2025-Q3,Wave 141,9,Human health and social work (private),50 to 99 employees,3,27.15,13.97,58.88,1.5,0
+2025,Q3,2025-Q3,Wave 141,9,Human health and social work (private),100 to 249 employees,4,31.56,14.94,53.5,1.53,0
+2025,Q3,2025-Q3,Wave 141,9,Human health and social work (private),250+ employees,5,35.96,15.91,48.13,1.55,1
+2025,Q3,2025-Q3,Wave 141,9,Accommodation and food service activities,0 to 9 employees,1,17.01,11.74,71.25,1.43,0
+2025,Q3,2025-Q3,Wave 141,9,Accommodation and food service activities,10 to 49 employees,2,18.83,12.14,69.03,1.44,0
+2025,Q3,2025-Q3,Wave 141,9,Accommodation and food service activities,50 to 99 employees,3,22.47,12.94,64.59,1.47,0
+2025,Q3,2025-Q3,Wave 141,9,Accommodation and food service activities,100 to 249 employees,4,26.12,13.75,60.13,1.49,0
+2025,Q3,2025-Q3,Wave 141,9,Accommodation and food service activities,250+ employees,5,29.76,14.55,55.69,1.51,0
+2025,Q3,2025-Q3,Wave 141,9,Wholesale and retail trade,0 to 9 employees,1,16.3,11.59,72.11,1.43,0
+2025,Q3,2025-Q3,Wave 141,9,Wholesale and retail trade,10 to 49 employees,2,18.04,11.97,69.99,1.44,0
+2025,Q3,2025-Q3,Wave 141,9,Wholesale and retail trade,50 to 99 employees,3,21.54,12.74,65.72,1.46,0
+2025,Q3,2025-Q3,Wave 141,9,Wholesale and retail trade,100 to 249 employees,4,25.03,13.51,61.46,1.48,0
+2025,Q3,2025-Q3,Wave 141,9,Wholesale and retail trade,250+ employees,5,28.52,14.27,57.21,1.51,0
+2025,Q3,2025-Q3,Wave 141,9,Transportation and storage,0 to 9 employees,1,13.46,10.96,75.58,1.41,0
+2025,Q3,2025-Q3,Wave 141,9,Transportation and storage,10 to 49 employees,2,14.91,11.28,73.81,1.42,0
+2025,Q3,2025-Q3,Wave 141,9,Transportation and storage,50 to 99 employees,3,17.79,11.91,70.3,1.44,0
+2025,Q3,2025-Q3,Wave 141,9,Transportation and storage,100 to 249 employees,4,20.68,12.55,66.77,1.45,0
+2025,Q3,2025-Q3,Wave 141,9,Transportation and storage,250+ employees,5,23.56,13.18,63.26,1.47,0
+2025,Q3,2025-Q3,Wave 141,9,Construction,0 to 9 employees,1,9.21,10.03,80.76,1.38,0
+2025,Q3,2025-Q3,Wave 141,9,Construction,10 to 49 employees,2,10.2,10.24,79.56,1.39,0
+2025,Q3,2025-Q3,Wave 141,9,Construction,50 to 99 employees,3,12.17,10.68,77.15,1.4,0
+2025,Q3,2025-Q3,Wave 141,9,Construction,100 to 249 employees,4,14.15,11.11,74.74,1.41,0
+2025,Q3,2025-Q3,Wave 141,9,Construction,250+ employees,5,16.12,11.55,72.33,1.42,0
+2025,Q4,2025-Q4,Wave 147,10,Information and communication,0 to 9 employees,1,43.09,17.48,39.43,1.6,1
+2025,Q4,2025-Q4,Wave 147,10,Information and communication,10 to 49 employees,2,47.7,18.49,33.81,1.63,1
+2025,Q4,2025-Q4,Wave 147,10,Information and communication,50 to 99 employees,3,56.93,20.52,22.55,1.69,1
+2025,Q4,2025-Q4,Wave 147,10,Information and communication,100 to 249 employees,4,66.17,22.56,11.27,1.75,1
+2025,Q4,2025-Q4,Wave 147,10,Information and communication,250+ employees,5,75.4,24.59,0.01,1.81,1
+2025,Q4,2025-Q4,Wave 147,10,Education (private sector),0 to 9 employees,1,37.89,16.34,45.77,1.57,1
+2025,Q4,2025-Q4,Wave 147,10,Education (private sector),10 to 49 employees,2,41.94,17.23,40.83,1.59,1
+2025,Q4,2025-Q4,Wave 147,10,Education (private sector),50 to 99 employees,3,50.06,19.01,30.93,1.65,1
+2025,Q4,2025-Q4,Wave 147,10,Education (private sector),100 to 249 employees,4,58.18,20.8,21.02,1.7,1
+2025,Q4,2025-Q4,Wave 147,10,Education (private sector),250+ employees,5,66.3,22.59,11.11,1.75,1
+2025,Q4,2025-Q4,Wave 147,10,"Professional, scientific and technical activities",0 to 9 employees,1,35.66,15.85,48.49,1.55,1
+2025,Q4,2025-Q4,Wave 147,10,"Professional, scientific and technical activities",10 to 49 employees,2,39.48,16.69,43.83,1.58,1
+2025,Q4,2025-Q4,Wave 147,10,"Professional, scientific and technical activities",50 to 99 employees,3,47.12,18.37,34.51,1.63,1
+2025,Q4,2025-Q4,Wave 147,10,"Professional, scientific and technical activities",100 to 249 employees,4,54.76,20.05,25.19,1.68,1
+2025,Q4,2025-Q4,Wave 147,10,"Professional, scientific and technical activities",250+ employees,5,62.4,21.73,15.87,1.73,1
+2025,Q4,2025-Q4,Wave 147,10,"Arts, entertainment and recreation",0 to 9 employees,1,30.46,14.7,54.84,1.52,0
+2025,Q4,2025-Q4,Wave 147,10,"Arts, entertainment and recreation",10 to 49 employees,2,33.72,15.42,50.86,1.54,0
+2025,Q4,2025-Q4,Wave 147,10,"Arts, entertainment and recreation",50 to 99 employees,3,40.25,16.86,42.89,1.58,1
+2025,Q4,2025-Q4,Wave 147,10,"Arts, entertainment and recreation",100 to 249 employees,4,46.77,18.29,34.94,1.62,1
+2025,Q4,2025-Q4,Wave 147,10,"Arts, entertainment and recreation",250+ employees,5,53.3,19.73,26.97,1.67,1
+2025,Q4,2025-Q4,Wave 147,10,Administrative and support service activities,0 to 9 employees,1,28.23,14.21,57.56,1.5,0
+2025,Q4,2025-Q4,Wave 147,10,Administrative and support service activities,10 to 49 employees,2,31.25,14.88,53.87,1.52,0
+2025,Q4,2025-Q4,Wave 147,10,Administrative and support service activities,50 to 99 employees,3,37.3,16.21,46.49,1.56,1
+2025,Q4,2025-Q4,Wave 147,10,Administrative and support service activities,100 to 249 employees,4,43.35,17.54,39.11,1.6,1
+2025,Q4,2025-Q4,Wave 147,10,Administrative and support service activities,250+ employees,5,49.4,18.87,31.73,1.64,1
+2025,Q4,2025-Q4,Wave 147,10,Real estate activities,0 to 9 employees,1,26,13.72,60.28,1.49,0
+2025,Q4,2025-Q4,Wave 147,10,Real estate activities,10 to 49 employees,2,28.79,14.33,56.88,1.51,0
+2025,Q4,2025-Q4,Wave 147,10,Real estate activities,50 to 99 employees,3,34.36,15.56,50.08,1.54,0
+2025,Q4,2025-Q4,Wave 147,10,Real estate activities,100 to 249 employees,4,39.93,16.78,43.29,1.58,1
+2025,Q4,2025-Q4,Wave 147,10,Real estate activities,250+ employees,5,45.5,18.01,36.49,1.62,1
+2025,Q4,2025-Q4,Wave 147,10,Other service activities,0 to 9 employees,1,24.51,13.39,62.1,1.48,0
+2025,Q4,2025-Q4,Wave 147,10,Other service activities,10 to 49 employees,2,27.14,13.97,58.89,1.5,0
+2025,Q4,2025-Q4,Wave 147,10,Other service activities,50 to 99 employees,3,32.39,15.13,52.48,1.53,0
+2025,Q4,2025-Q4,Wave 147,10,Other service activities,100 to 249 employees,4,37.65,16.28,46.07,1.56,1
+2025,Q4,2025-Q4,Wave 147,10,Other service activities,250+ employees,5,42.9,17.44,39.66,1.6,1
+2025,Q4,2025-Q4,Wave 147,10,Manufacturing,0 to 9 employees,1,23.03,13.07,63.9,1.47,0
+2025,Q4,2025-Q4,Wave 147,10,Manufacturing,10 to 49 employees,2,25.5,13.61,60.89,1.49,0
+2025,Q4,2025-Q4,Wave 147,10,Manufacturing,50 to 99 employees,3,30.43,14.69,54.88,1.52,0
+2025,Q4,2025-Q4,Wave 147,10,Manufacturing,100 to 249 employees,4,35.37,15.78,48.85,1.55,1
+2025,Q4,2025-Q4,Wave 147,10,Manufacturing,250+ employees,5,40.3,16.87,42.83,1.58,1
+2025,Q4,2025-Q4,Wave 147,10,Human health and social work (private),0 to 9 employees,1,21.54,12.74,65.72,1.46,0
+2025,Q4,2025-Q4,Wave 147,10,Human health and social work (private),10 to 49 employees,2,23.85,13.25,62.9,1.48,0
+2025,Q4,2025-Q4,Wave 147,10,Human health and social work (private),50 to 99 employees,3,28.47,14.26,57.27,1.51,0
+2025,Q4,2025-Q4,Wave 147,10,Human health and social work (private),100 to 249 employees,4,33.08,15.28,51.64,1.54,0
+2025,Q4,2025-Q4,Wave 147,10,Human health and social work (private),250+ employees,5,37.7,16.29,46.01,1.57,1
+2025,Q4,2025-Q4,Wave 147,10,Accommodation and food service activities,0 to 9 employees,1,17.83,11.92,70.25,1.44,0
+2025,Q4,2025-Q4,Wave 147,10,Accommodation and food service activities,10 to 49 employees,2,19.74,12.34,67.92,1.45,0
+2025,Q4,2025-Q4,Wave 147,10,Accommodation and food service activities,50 to 99 employees,3,23.56,13.18,63.26,1.47,0
+2025,Q4,2025-Q4,Wave 147,10,Accommodation and food service activities,100 to 249 employees,4,27.38,14.02,58.6,1.5,0
+2025,Q4,2025-Q4,Wave 147,10,Accommodation and food service activities,250+ employees,5,31.2,14.86,53.94,1.52,0
+2025,Q4,2025-Q4,Wave 147,10,Wholesale and retail trade,0 to 9 employees,1,17.09,11.76,71.15,1.43,0
+2025,Q4,2025-Q4,Wave 147,10,Wholesale and retail trade,10 to 49 employees,2,18.92,12.16,68.92,1.44,0
+2025,Q4,2025-Q4,Wave 147,10,Wholesale and retail trade,50 to 99 employees,3,22.58,12.97,64.45,1.47,0
+2025,Q4,2025-Q4,Wave 147,10,Wholesale and retail trade,100 to 249 employees,4,26.24,13.77,59.99,1.49,0
+2025,Q4,2025-Q4,Wave 147,10,Wholesale and retail trade,250+ employees,5,29.9,14.58,55.52,1.51,0
+2025,Q4,2025-Q4,Wave 147,10,Transportation and storage,0 to 9 employees,1,14.11,11.1,74.79,1.41,0
+2025,Q4,2025-Q4,Wave 147,10,Transportation and storage,10 to 49 employees,2,15.63,11.44,72.93,1.42,0
+2025,Q4,2025-Q4,Wave 147,10,Transportation and storage,50 to 99 employees,3,18.65,12.1,69.25,1.44,0
+2025,Q4,2025-Q4,Wave 147,10,Transportation and storage,100 to 249 employees,4,21.68,12.77,65.55,1.46,0
+2025,Q4,2025-Q4,Wave 147,10,Transportation and storage,250+ employees,5,24.7,13.43,61.87,1.48,0
+2025,Q4,2025-Q4,Wave 147,10,Construction,0 to 9 employees,1,9.66,10.13,80.21,1.38,0
+2025,Q4,2025-Q4,Wave 147,10,Construction,10 to 49 employees,2,10.69,10.35,78.96,1.39,0
+2025,Q4,2025-Q4,Wave 147,10,Construction,50 to 99 employees,3,12.76,10.81,76.43,1.4,0
+2025,Q4,2025-Q4,Wave 147,10,Construction,100 to 249 employees,4,14.83,11.26,73.91,1.42,0
+2025,Q4,2025-Q4,Wave 147,10,Construction,250+ employees,5,16.9,11.72,71.38,1.43,0
+2026,Q1,2026-Q1,Wave 153,11,Information and communication,0 to 9 employees,1,44.81,17.86,37.33,1.61,1
+2026,Q1,2026-Q1,Wave 153,11,Information and communication,10 to 49 employees,2,49.61,18.91,31.48,1.64,1
+2026,Q1,2026-Q1,Wave 153,11,Information and communication,50 to 99 employees,3,59.21,21.03,19.76,1.7,1
+2026,Q1,2026-Q1,Wave 153,11,Information and communication,100 to 249 employees,4,68.81,23.14,8.05,1.77,1
+2026,Q1,2026-Q1,Wave 153,11,Information and communication,250+ employees,5,78.42,25.25,0,1.83,1
+2026,Q1,2026-Q1,Wave 153,11,Education (private sector),0 to 9 employees,1,39.4,16.67,43.93,1.58,1
+2026,Q1,2026-Q1,Wave 153,11,Education (private sector),10 to 49 employees,2,43.62,17.6,38.78,1.6,1
+2026,Q1,2026-Q1,Wave 153,11,Education (private sector),50 to 99 employees,3,52.07,19.46,28.47,1.66,1
+2026,Q1,2026-Q1,Wave 153,11,Education (private sector),100 to 249 employees,4,60.51,21.31,18.18,1.71,1
+2026,Q1,2026-Q1,Wave 153,11,Education (private sector),250+ employees,5,68.95,23.17,7.88,1.77,1
+2026,Q1,2026-Q1,Wave 153,11,"Professional, scientific and technical activities",0 to 9 employees,1,37.08,16.16,46.76,1.56,1
+2026,Q1,2026-Q1,Wave 153,11,"Professional, scientific and technical activities",10 to 49 employees,2,41.06,17.03,41.91,1.59,1
+2026,Q1,2026-Q1,Wave 153,11,"Professional, scientific and technical activities",50 to 99 employees,3,49,18.78,32.22,1.64,1
+2026,Q1,2026-Q1,Wave 153,11,"Professional, scientific and technical activities",100 to 249 employees,4,56.95,20.53,22.52,1.69,1
+2026,Q1,2026-Q1,Wave 153,11,"Professional, scientific and technical activities",250+ employees,5,64.9,22.28,12.82,1.74,1
+2026,Q1,2026-Q1,Wave 153,11,"Arts, entertainment and recreation",0 to 9 employees,1,31.68,14.97,53.35,1.53,0
+2026,Q1,2026-Q1,Wave 153,11,"Arts, entertainment and recreation",10 to 49 employees,2,35.07,15.72,49.21,1.55,1
+2026,Q1,2026-Q1,Wave 153,11,"Arts, entertainment and recreation",50 to 99 employees,3,41.86,17.21,40.93,1.59,1
+2026,Q1,2026-Q1,Wave 153,11,"Arts, entertainment and recreation",100 to 249 employees,4,48.64,18.7,32.66,1.64,1
+2026,Q1,2026-Q1,Wave 153,11,"Arts, entertainment and recreation",250+ employees,5,55.43,20.19,24.38,1.68,1
+2026,Q1,2026-Q1,Wave 153,11,Administrative and support service activities,0 to 9 employees,1,29.36,14.46,56.18,1.51,0
+2026,Q1,2026-Q1,Wave 153,11,Administrative and support service activities,10 to 49 employees,2,32.5,15.15,52.35,1.53,0
+2026,Q1,2026-Q1,Wave 153,11,Administrative and support service activities,50 to 99 employees,3,38.79,16.53,44.68,1.57,1
+2026,Q1,2026-Q1,Wave 153,11,Administrative and support service activities,100 to 249 employees,4,45.09,17.92,36.99,1.61,1
+2026,Q1,2026-Q1,Wave 153,11,Administrative and support service activities,250+ employees,5,51.38,19.3,29.32,1.65,1
+2026,Q1,2026-Q1,Wave 153,11,Real estate activities,0 to 9 employees,1,27.04,13.95,59.01,1.5,0
+2026,Q1,2026-Q1,Wave 153,11,Real estate activities,10 to 49 employees,2,29.94,14.59,55.47,1.51,0
+2026,Q1,2026-Q1,Wave 153,11,Real estate activities,50 to 99 employees,3,35.73,15.86,48.41,1.55,1
+2026,Q1,2026-Q1,Wave 153,11,Real estate activities,100 to 249 employees,4,41.53,17.14,41.33,1.59,1
+2026,Q1,2026-Q1,Wave 153,11,Real estate activities,250+ employees,5,47.32,18.41,34.27,1.63,1
+2026,Q1,2026-Q1,Wave 153,11,Other service activities,0 to 9 employees,1,25.49,13.61,60.9,1.49,0
+2026,Q1,2026-Q1,Wave 153,11,Other service activities,10 to 49 employees,2,28.23,14.21,57.56,1.5,0
+2026,Q1,2026-Q1,Wave 153,11,Other service activities,50 to 99 employees,3,33.69,15.41,50.9,1.54,0
+2026,Q1,2026-Q1,Wave 153,11,Other service activities,100 to 249 employees,4,39.15,16.61,44.24,1.57,1
+2026,Q1,2026-Q1,Wave 153,11,Other service activities,250+ employees,5,44.62,17.82,37.56,1.61,1
+2026,Q1,2026-Q1,Wave 153,11,Manufacturing,0 to 9 employees,1,23.95,13.27,62.78,1.48,0
+2026,Q1,2026-Q1,Wave 153,11,Manufacturing,10 to 49 employees,2,26.52,13.83,59.65,1.49,0
+2026,Q1,2026-Q1,Wave 153,11,Manufacturing,50 to 99 employees,3,31.65,14.96,53.39,1.53,0
+2026,Q1,2026-Q1,Wave 153,11,Manufacturing,100 to 249 employees,4,36.78,16.09,47.13,1.56,1
+2026,Q1,2026-Q1,Wave 153,11,Manufacturing,250+ employees,5,41.91,17.22,40.87,1.59,1
+2026,Q1,2026-Q1,Wave 153,11,Human health and social work (private),0 to 9 employees,1,22.4,12.93,64.67,1.47,0
+2026,Q1,2026-Q1,Wave 153,11,Human health and social work (private),10 to 49 employees,2,24.81,13.46,61.73,1.48,0
+2026,Q1,2026-Q1,Wave 153,11,Human health and social work (private),50 to 99 employees,3,29.61,14.51,55.88,1.51,0
+2026,Q1,2026-Q1,Wave 153,11,Human health and social work (private),100 to 249 employees,4,34.41,15.57,50.02,1.54,0
+2026,Q1,2026-Q1,Wave 153,11,Human health and social work (private),250+ employees,5,39.21,16.63,44.16,1.57,1
+2026,Q1,2026-Q1,Wave 153,11,Accommodation and food service activities,0 to 9 employees,1,18.54,12.08,69.38,1.44,0
+2026,Q1,2026-Q1,Wave 153,11,Accommodation and food service activities,10 to 49 employees,2,20.53,12.52,66.95,1.45,0
+2026,Q1,2026-Q1,Wave 153,11,Accommodation and food service activities,50 to 99 employees,3,24.5,13.39,62.11,1.48,0
+2026,Q1,2026-Q1,Wave 153,11,Accommodation and food service activities,100 to 249 employees,4,28.47,14.26,57.27,1.51,0
+2026,Q1,2026-Q1,Wave 153,11,Accommodation and food service activities,250+ employees,5,32.45,15.14,52.41,1.53,0
+2026,Q1,2026-Q1,Wave 153,11,Wholesale and retail trade,0 to 9 employees,1,17.77,11.91,70.32,1.44,0
+2026,Q1,2026-Q1,Wave 153,11,Wholesale and retail trade,10 to 49 employees,2,19.67,12.33,68,1.45,0
+2026,Q1,2026-Q1,Wave 153,11,Wholesale and retail trade,50 to 99 employees,3,23.48,13.17,63.35,1.47,0
+2026,Q1,2026-Q1,Wave 153,11,Wholesale and retail trade,100 to 249 employees,4,27.29,14,58.71,1.5,0
+2026,Q1,2026-Q1,Wave 153,11,Wholesale and retail trade,250+ employees,5,31.1,14.84,54.06,1.52,0
+2026,Q1,2026-Q1,Wave 153,11,Transportation and storage,0 to 9 employees,1,14.68,11.23,74.09,1.42,0
+2026,Q1,2026-Q1,Wave 153,11,Transportation and storage,10 to 49 employees,2,16.25,11.57,72.18,1.43,0
+2026,Q1,2026-Q1,Wave 153,11,Transportation and storage,50 to 99 employees,3,19.4,12.27,68.33,1.45,0
+2026,Q1,2026-Q1,Wave 153,11,Transportation and storage,100 to 249 employees,4,22.54,12.96,64.5,1.47,0
+2026,Q1,2026-Q1,Wave 153,11,Transportation and storage,250+ employees,5,25.69,13.65,60.66,1.49,0
+2026,Q1,2026-Q1,Wave 153,11,Construction,0 to 9 employees,1,10.04,10.21,79.75,1.39,0
+2026,Q1,2026-Q1,Wave 153,11,Construction,10 to 49 employees,2,11.12,10.45,78.43,1.39,0
+2026,Q1,2026-Q1,Wave 153,11,Construction,50 to 99 employees,3,13.27,10.92,75.81,1.41,0
+2026,Q1,2026-Q1,Wave 153,11,Construction,100 to 249 employees,4,15.42,11.39,73.19,1.42,0
+2026,Q1,2026-Q1,Wave 153,11,Construction,250+ employees,5,17.58,11.87,70.55,1.43,0
+2026,Q2,2026-Q2,Wave 159,12,Information and communication,0 to 9 employees,1,46.4,18.21,35.39,1.62,1
+2026,Q2,2026-Q2,Wave 159,12,Information and communication,10 to 49 employees,2,51.37,19.3,29.33,1.65,1
+2026,Q2,2026-Q2,Wave 159,12,Information and communication,50 to 99 employees,3,61.31,21.49,17.2,1.72,1
+2026,Q2,2026-Q2,Wave 159,12,Information and communication,100 to 249 employees,4,71.26,23.68,5.06,1.78,1
+2026,Q2,2026-Q2,Wave 159,12,Information and communication,250+ employees,5,81.2,25.86,0,1.85,1
+2026,Q2,2026-Q2,Wave 159,12,Education (private sector),0 to 9 employees,1,40.8,16.98,42.22,1.59,1
+2026,Q2,2026-Q2,Wave 159,12,Education (private sector),10 to 49 employees,2,45.17,17.94,36.89,1.61,1
+2026,Q2,2026-Q2,Wave 159,12,Education (private sector),50 to 99 employees,3,53.91,19.86,26.23,1.67,1
+2026,Q2,2026-Q2,Wave 159,12,Education (private sector),100 to 249 employees,4,62.66,21.79,15.55,1.73,1
+2026,Q2,2026-Q2,Wave 159,12,Education (private sector),250+ employees,5,71.4,23.71,4.89,1.78,1
+2026,Q2,2026-Q2,Wave 159,12,"Professional, scientific and technical activities",0 to 9 employees,1,38.4,16.45,45.15,1.57,1
+2026,Q2,2026-Q2,Wave 159,12,"Professional, scientific and technical activities",10 to 49 employees,2,42.51,17.35,40.14,1.6,1
+2026,Q2,2026-Q2,Wave 159,12,"Professional, scientific and technical activities",50 to 99 employees,3,50.74,19.16,30.1,1.65,1
+2026,Q2,2026-Q2,Wave 159,12,"Professional, scientific and technical activities",100 to 249 employees,4,58.97,20.97,20.06,1.7,1
+2026,Q2,2026-Q2,Wave 159,12,"Professional, scientific and technical activities",250+ employees,5,67.2,22.78,10.02,1.76,1
+2026,Q2,2026-Q2,Wave 159,12,"Arts, entertainment and recreation",0 to 9 employees,1,32.8,15.22,51.98,1.53,0
+2026,Q2,2026-Q2,Wave 159,12,"Arts, entertainment and recreation",10 to 49 employees,2,36.31,15.99,47.7,1.56,1
+2026,Q2,2026-Q2,Wave 159,12,"Arts, entertainment and recreation",50 to 99 employees,3,43.34,17.53,39.13,1.6,1
+2026,Q2,2026-Q2,Wave 159,12,"Arts, entertainment and recreation",100 to 249 employees,4,50.37,19.08,30.55,1.65,1
+2026,Q2,2026-Q2,Wave 159,12,"Arts, entertainment and recreation",250+ employees,5,57.4,20.63,21.97,1.69,1
+2026,Q2,2026-Q2,Wave 159,12,Administrative and support service activities,0 to 9 employees,1,30.4,14.69,54.91,1.52,0
+2026,Q2,2026-Q2,Wave 159,12,Administrative and support service activities,10 to 49 employees,2,33.66,15.41,50.93,1.54,0
+2026,Q2,2026-Q2,Wave 159,12,Administrative and support service activities,50 to 99 employees,3,40.17,16.84,42.99,1.58,1
+2026,Q2,2026-Q2,Wave 159,12,Administrative and support service activities,100 to 249 employees,4,46.69,18.27,35.04,1.62,1
+2026,Q2,2026-Q2,Wave 159,12,Administrative and support service activities,250+ employees,5,53.2,19.7,27.1,1.67,1
+2026,Q2,2026-Q2,Wave 159,12,Real estate activities,0 to 9 employees,1,28,14.16,57.84,1.5,0
+2026,Q2,2026-Q2,Wave 159,12,Real estate activities,10 to 49 employees,2,31,14.82,54.18,1.52,0
+2026,Q2,2026-Q2,Wave 159,12,Real estate activities,50 to 99 employees,3,37,16.14,46.86,1.56,1
+2026,Q2,2026-Q2,Wave 159,12,Real estate activities,100 to 249 employees,4,43,17.46,39.54,1.6,1
+2026,Q2,2026-Q2,Wave 159,12,Real estate activities,250+ employees,5,49,18.78,32.22,1.64,1
+2026,Q2,2026-Q2,Wave 159,12,Other service activities,0 to 9 employees,1,26.4,13.81,59.79,1.49,0
+2026,Q2,2026-Q2,Wave 159,12,Other service activities,10 to 49 employees,2,29.23,14.43,56.34,1.51,0
+2026,Q2,2026-Q2,Wave 159,12,Other service activities,50 to 99 employees,3,34.89,15.68,49.43,1.55,0
+2026,Q2,2026-Q2,Wave 159,12,Other service activities,100 to 249 employees,4,40.54,16.92,42.54,1.58,1
+2026,Q2,2026-Q2,Wave 159,12,Other service activities,250+ employees,5,46.2,18.16,35.64,1.62,1
+2026,Q2,2026-Q2,Wave 159,12,Manufacturing,0 to 9 employees,1,24.8,13.46,61.74,1.48,0
+2026,Q2,2026-Q2,Wave 159,12,Manufacturing,10 to 49 employees,2,27.46,14.04,58.5,1.5,0
+2026,Q2,2026-Q2,Wave 159,12,Manufacturing,50 to 99 employees,3,32.77,15.21,52.02,1.53,0
+2026,Q2,2026-Q2,Wave 159,12,Manufacturing,100 to 249 employees,4,38.09,16.38,45.53,1.57,1
+2026,Q2,2026-Q2,Wave 159,12,Manufacturing,250+ employees,5,43.4,17.55,39.05,1.6,1
+2026,Q2,2026-Q2,Wave 159,12,Human health and social work (private),0 to 9 employees,1,23.2,13.1,63.7,1.47,0
+2026,Q2,2026-Q2,Wave 159,12,Human health and social work (private),10 to 49 employees,2,25.69,13.65,60.66,1.49,0
+2026,Q2,2026-Q2,Wave 159,12,Human health and social work (private),50 to 99 employees,3,30.66,14.75,54.59,1.52,0
+2026,Q2,2026-Q2,Wave 159,12,Human health and social work (private),100 to 249 employees,4,35.63,15.84,48.53,1.55,1
+2026,Q2,2026-Q2,Wave 159,12,Human health and social work (private),250+ employees,5,40.6,16.93,42.47,1.58,1
+2026,Q2,2026-Q2,Wave 159,12,Accommodation and food service activities,0 to 9 employees,1,19.2,12.22,68.58,1.44,0
+2026,Q2,2026-Q2,Wave 159,12,Accommodation and food service activities,10 to 49 employees,2,21.26,12.68,66.06,1.46,0
+2026,Q2,2026-Q2,Wave 159,12,Accommodation and food service activities,50 to 99 employees,3,25.37,13.58,61.05,1.48,0
+2026,Q2,2026-Q2,Wave 159,12,Accommodation and food service activities,100 to 249 employees,4,29.49,14.49,56.02,1.51,0
+2026,Q2,2026-Q2,Wave 159,12,Accommodation and food service activities,250+ employees,5,33.6,15.39,51.01,1.54,0
+2026,Q2,2026-Q2,Wave 159,12,Wholesale and retail trade,0 to 9 employees,1,18.4,12.05,69.55,1.44,0
+2026,Q2,2026-Q2,Wave 159,12,Wholesale and retail trade,10 to 49 employees,2,20.37,12.48,67.15,1.45,0
+2026,Q2,2026-Q2,Wave 159,12,Wholesale and retail trade,50 to 99 employees,3,24.31,13.35,62.34,1.48,0
+2026,Q2,2026-Q2,Wave 159,12,Wholesale and retail trade,100 to 249 employees,4,28.26,14.22,57.52,1.5,0
+2026,Q2,2026-Q2,Wave 159,12,Wholesale and retail trade,250+ employees,5,32.2,15.08,52.72,1.53,0
+2026,Q2,2026-Q2,Wave 159,12,Transportation and storage,0 to 9 employees,1,15.2,11.34,73.46,1.42,0
+2026,Q2,2026-Q2,Wave 159,12,Transportation and storage,10 to 49 employees,2,16.83,11.7,71.47,1.43,0
+2026,Q2,2026-Q2,Wave 159,12,Transportation and storage,50 to 99 employees,3,20.09,12.42,67.49,1.45,0
+2026,Q2,2026-Q2,Wave 159,12,Transportation and storage,100 to 249 employees,4,23.34,13.13,63.53,1.47,0
+2026,Q2,2026-Q2,Wave 159,12,Transportation and storage,250+ employees,5,26.6,13.85,59.55,1.49,0
+2026,Q2,2026-Q2,Wave 159,12,Construction,0 to 9 employees,1,10.4,10.29,79.31,1.39,0
+2026,Q2,2026-Q2,Wave 159,12,Construction,10 to 49 employees,2,11.51,10.53,77.96,1.39,0
+2026,Q2,2026-Q2,Wave 159,12,Construction,50 to 99 employees,3,13.74,11.02,75.24,1.41,0
+2026,Q2,2026-Q2,Wave 159,12,Construction,100 to 249 employees,4,15.97,11.51,72.52,1.42,0
+2026,Q2,2026-Q2,Wave 159,12,Construction,250+ employees,5,18.2,12,69.8,1.44,0
